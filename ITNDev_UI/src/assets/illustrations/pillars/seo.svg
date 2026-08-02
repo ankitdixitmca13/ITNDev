@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" fill="none" role="img" aria-labelledby="pillarSeoTitle pillarSeoDesc">
+  <title id="pillarSeoTitle">SEO and growth</title>
+  <desc id="pillarSeoDesc">Search, analytics, and growth connected in a simple vertical flow.</desc>
+  <rect width="720" height="450" rx="16" fill="#EEF4FB"/>
+
+  <path d="M360 90 V360" stroke="#1E7AE5" stroke-opacity="0.28" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Search -->
+  <g transform="translate(324 56)">
+    <circle cx="32" cy="32" r="30" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+    <circle cx="30" cy="30" r="12" fill="none" stroke="#1E7AE5" stroke-width="3"/>
+    <path d="M40 40 L52 52" stroke="#1E7AE5" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Analytics -->
+  <g transform="translate(308 168)">
+    <rect width="104" height="72" rx="12" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+    <rect x="20" y="48" width="12" height="16" rx="2" fill="#CBD5E1"/>
+    <rect x="38" y="38" width="12" height="26" rx="2" fill="#38BDF8"/>
+    <rect x="56" y="28" width="12" height="36" rx="2" fill="#1E7AE5"/>
+    <rect x="74" y="18" width="12" height="46" rx="2" fill="#12203A"/>
+    <path d="M18 58 H86" stroke="#E2E8F0" stroke-width="1.5"/>
+  </g>
+
+  <!-- Growth -->
+  <g transform="translate(316 288)">
+    <circle cx="44" cy="44" r="40" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+    <path d="M20 56 L36 40 L52 48 L68 24" stroke="#1E7AE5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M56 24 H68 V36" stroke="#1E7AE5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" fill="none" role="img" aria-labelledby="cloudArchTitle cloudArchDesc">
+  <title id="cloudArchTitle">Cloud architecture stack</title>
+  <desc id="cloudArchDesc">Simple cloud stack with CDN, load balancer, application servers, and database.</desc>
+  <rect width="900" height="560" rx="16" fill="#EEF4FB"/>
+
+  <!-- CDN / Edge -->
+  <g transform="translate(370 48)">
+    <circle cx="80" cy="36" r="32" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+    <path d="M56 40 C48 40 44 36 44 32 C44 26 50 22 58 22 C58 16 64 12 72 12 C80 12 86 16 86 22 C92 22 96 26 96 32 C96 38 92 42 86 42 H56" fill="#38BDF8" fill-opacity="0.3" stroke="#1E7AE5" stroke-width="2"/>
+  </g>
+
+  <path d="M450 116 V156" stroke="#1E7AE5" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Load Balancer -->
+  <g transform="translate(350 156)">
+    <rect width="200" height="56" rx="12" fill="#1E7AE5"/>
+    <path d="M60 28 H140" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M100 16 V40 M80 22 V34 M120 22 V34" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="60" cy="28" r="8" fill="#FFFFFF" fill-opacity="0.25"/>
+    <circle cx="140" cy="28" r="8" fill="#FFFFFF" fill-opacity="0.25"/>
+  </g>
+
+  <path d="M370 212 V252 M450 212 V252 M530 212 V252" stroke="#1E7AE5" stroke-opacity="0.3" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- App Servers -->
+  <g transform="translate(280 252)">
+    <rect width="80" height="72" rx="10" fill="#12203A"/>
+    <rect x="14" y="14" width="52" height="8" rx="2" fill="#1E7AE5" fill-opacity="0.55"/>
+    <rect x="14" y="28" width="52" height="8" rx="2" fill="#334155"/>
+    <rect x="14" y="42" width="52" height="8" rx="2" fill="#334155"/>
+    <rect x="120" y="0" width="80" height="72" rx="10" fill="#12203A"/>
+    <rect x="134" y="14" width="52" height="8" rx="2" fill="#1E7AE5" fill-opacity="0.55"/>
+    <rect x="134" y="28" width="52" height="8" rx="2" fill="#334155"/>
+    <rect x="134" y="42" width="52" height="8" rx="2" fill="#334155"/>
+    <rect x="240" y="0" width="80" height="72" rx="10" fill="#12203A"/>
+    <rect x="254" y="14" width="52" height="8" rx="2" fill="#1E7AE5" fill-opacity="0.55"/>
+    <rect x="254" y="28" width="52" height="8" rx="2" fill="#334155"/>
+    <rect x="254" y="42" width="52" height="8" rx="2" fill="#334155"/>
+  </g>
+
+  <path d="M450 324 V380" stroke="#1E7AE5" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Database -->
+  <g transform="translate(390 380)">
+    <ellipse cx="60" cy="18" rx="60" ry="16" fill="#12203A"/>
+    <path d="M0 18 V72 C0 80.8 26.9 88 60 88 C93.1 88 120 80.8 120 72 V18" fill="#1A3050"/>
+    <ellipse cx="60" cy="18" rx="60" ry="16" fill="none" stroke="#38BDF8" stroke-width="2"/>
+    <path d="M0 40 C0 48.8 26.9 56 60 56 C93.1 56 120 48.8 120 40" stroke="#38BDF8" stroke-width="1.5" fill="none"/>
+    <path d="M0 60 C0 68.8 26.9 76 60 76 C93.1 76 120 68.8 120 60" stroke="#38BDF8" stroke-width="1.5" fill="none"/>
+  </g>
+
+  <!-- Storage -->
+  <g transform="translate(680 380)">
+    <rect width="120" height="64" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+    <rect x="16" y="16" width="88" height="10" rx="2" fill="#334155"/>
+    <rect x="16" y="34" width="88" height="10" rx="2" fill="#334155"/>
+    <circle cx="26" cy="21" r="3" fill="#14B8A6"/>
+    <circle cx="26" cy="39" r="3" fill="#14B8A6"/>
+  </g>
+
+  <path d="M510 424 H680" stroke="#1E7AE5" stroke-opacity="0.3" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 4"/>
+</svg>

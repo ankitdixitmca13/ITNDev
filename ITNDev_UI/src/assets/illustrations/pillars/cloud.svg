@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" fill="none" role="img" aria-labelledby="pillarCloudTitle pillarCloudDesc">
+  <title id="pillarCloudTitle">Cloud infrastructure</title>
+  <desc id="pillarCloudDesc">Cloud, servers, storage, and database connected in a simple vertical flow.</desc>
+  <rect width="720" height="450" rx="16" fill="#EEF4FB"/>
+
+  <path d="M360 78 V372" stroke="#1E7AE5" stroke-opacity="0.28" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Cloud -->
+  <g transform="translate(308 48)">
+    <circle cx="32" cy="32" r="30" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+    <path d="M16 36 C10 36 6 32 6 27 C6 22 10 18 16 18 C16 12 22 8 30 8 C38 8 44 12 44 18 C50 18 54 22 54 28 C54 34 50 38 44 38 H16" fill="#38BDF8" fill-opacity="0.35" stroke="#1E7AE5" stroke-width="2"/>
+  </g>
+
+  <!-- Servers -->
+  <g transform="translate(296 138)">
+    <rect width="48" height="56" rx="8" fill="#12203A"/>
+    <rect x="10" y="10" width="28" height="6" rx="1.5" fill="#1E7AE5" fill-opacity="0.6"/>
+    <rect x="10" y="22" width="28" height="6" rx="1.5" fill="#334155"/>
+    <rect x="10" y="34" width="28" height="6" rx="1.5" fill="#334155"/>
+    <rect x="64" y="4" width="48" height="56" rx="8" fill="#12203A"/>
+    <rect x="74" y="14" width="28" height="6" rx="1.5" fill="#1E7AE5" fill-opacity="0.6"/>
+    <rect x="74" y="26" width="28" height="6" rx="1.5" fill="#334155"/>
+    <rect x="74" y="38" width="28" height="6" rx="1.5" fill="#334155"/>
+  </g>
+
+  <!-- Storage -->
+  <g transform="translate(312 232)">
+    <rect width="96" height="48" rx="10" fill="#1A3050"/>
+    <rect x="12" y="14" width="72" height="8" rx="2" fill="#334155"/>
+    <rect x="12" y="28" width="72" height="8" rx="2" fill="#334155"/>
+    <circle cx="20" cy="18" r="2" fill="#14B8A6"/>
+    <circle cx="20" cy="32" r="2" fill="#14B8A6"/>
+  </g>
+
+  <!-- Database -->
+  <g transform="translate(332 312)">
+    <ellipse cx="28" cy="14" rx="28" ry="10" fill="#12203A"/>
+    <path d="M0 14 V46 C0 51.5 12.5 56 28 56 C43.5 56 56 51.5 56 46 V14" fill="#1A3050"/>
+    <ellipse cx="28" cy="14" rx="28" ry="10" fill="none" stroke="#38BDF8" stroke-width="2"/>
+    <path d="M0 28 C0 33.5 12.5 38 28 38 C43.5 38 56 33.5 56 28" stroke="#38BDF8" stroke-width="1.5" fill="none"/>
+    <path d="M0 42 C0 47.5 12.5 52 28 52 C43.5 52 56 47.5 56 42" stroke="#38BDF8" stroke-width="1.5" fill="none"/>
+  </g>
+</svg>

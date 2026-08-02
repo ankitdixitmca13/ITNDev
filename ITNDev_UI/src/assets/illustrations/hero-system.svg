@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" fill="none" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Connected Enterprise Technology System</title>
+  <desc id="heroDesc">Isometric composition of integrated digital systems — dashboard analytics, AI node cluster, network infrastructure, cloud services, and growth metrics — unified in a single enterprise architecture view.</desc>
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="800" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#050B18"/>
+      <stop offset="1" stop-color="#0A1628"/>
+    </linearGradient>
+    <linearGradient id="heroBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#1E7AE5"/>
+      <stop offset="1" stop-color="#1565C0"/>
+    </linearGradient>
+    <linearGradient id="heroTeal" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#14B8A6"/>
+      <stop offset="1" stop-color="#0D9488"/>
+    </linearGradient>
+    <filter id="heroGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="heroShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" rx="24" fill="url(#heroBg)"/>
+  <circle cx="680" cy="90" r="100" fill="#1E7AE5" fill-opacity="0.08"/>
+  <circle cx="120" cy="480" r="120" fill="#0D9488" fill-opacity="0.06"/>
+  <!-- Isometric base platform -->
+  <path d="M120 420 L400 320 L680 420 L400 520 Z" fill="#12203A" stroke="#1E7AE5" stroke-opacity="0.2" stroke-width="1.5"/>
+  <path d="M120 420 L400 320 L680 420" stroke="#334155" stroke-width="1" fill="none"/>
+  <!-- Connection lines -->
+  <path d="M280 380 L400 340 M520 380 L400 340 M400 340 L400 260 M400 260 L320 200 M400 260 L480 200 M400 260 L400 180" stroke="#1E7AE5" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <circle cx="400" cy="340" r="5" fill="#1E7AE5"/>
+  <circle cx="400" cy="260" r="4" fill="#14B8A6"/>
+  <!-- Mini Dashboard (isometric left) -->
+  <g filter="url(#heroShadow)">
+    <path d="M180 360 L180 300 L280 250 L280 310 Z" fill="#151E32"/>
+    <path d="M280 250 L340 280 L340 340 L280 310 Z" fill="#1A2744"/>
+    <path d="M180 300 L280 250 L340 280 L240 330 Z" fill="#12203A" stroke="#1E7AE5" stroke-opacity="0.45" stroke-width="1.5"/>
+    <rect x="200" y="278" width="90" height="6" rx="3" fill="#E8F1FB" fill-opacity="0.5" transform="skewY(-18)"/>
+    <rect x="200" y="292" width="60" height="4" rx="2" fill="#64748B" transform="skewY(-18)"/>
+    <path d="M205 310 L220 300 L235 305 L250 290 L265 295" stroke="#14B8A6" stroke-width="2" fill="none" transform="skewY(-18)"/>
+    <rect x="255" y="298" width="30" height="14" rx="4" fill="#1565C0" fill-opacity="0.6" transform="skewY(-18)"/>
+  </g>
+  <!-- AI Node Cluster (center-top) -->
+  <g filter="url(#heroGlow)">
+    <circle cx="400" cy="180" r="48" stroke="#1E7AE5" stroke-opacity="0.25" stroke-width="1"/>
+    <circle cx="400" cy="180" r="32" stroke="#1E7AE5" stroke-opacity="0.4" stroke-width="1"/>
+    <circle cx="400" cy="180" r="18" fill="url(#heroBlue)"/>
+    <circle cx="400" cy="180" r="7" fill="#E8F1FB"/>
+    <circle cx="360" cy="155" r="8" fill="#0D9488" fill-opacity="0.8"/>
+    <circle cx="440" cy="155" r="8" fill="#1E7AE5" fill-opacity="0.8"/>
+    <circle cx="450" cy="200" r="7" fill="#64748B"/>
+    <circle cx="350" cy="200" r="7" fill="#14B8A6"/>
+    <path d="M368 160 L392 172 M432 160 L408 172 M358 196 L388 184 M442 196 L412 184" stroke="#334155" stroke-width="1.5"/>
+  </g>
+  <!-- Network Rack (isometric right) -->
+  <g filter="url(#heroShadow)">
+    <path d="M520 360 L520 280 L580 250 L580 330 Z" fill="#151E32"/>
+    <path d="M580 250 L640 280 L640 360 L580 330 Z" fill="#1A2744"/>
+    <path d="M520 280 L580 250 L640 280 L580 310 Z" fill="#12203A" stroke="#64748B" stroke-opacity="0.5" stroke-width="1.5"/>
+    <rect x="530" y="292" width="40" height="6" rx="2" fill="#1565C0" fill-opacity="0.7" transform="skewY(-18)"/>
+    <rect x="530" y="304" width="40" height="6" rx="2" fill="#334155" transform="skewY(-18)"/>
+    <rect x="530" y="316" width="40" height="6" rx="2" fill="#0D9488" fill-opacity="0.6" transform="skewY(-18)"/>
+    <circle cx="595" cy="298" r="2" fill="#14B8A6" transform="skewY(-18)"/>
+    <circle cx="595" cy="310" r="2" fill="#14B8A6" transform="skewY(-18)"/>
+    <circle cx="595" cy="322" r="2" fill="#64748B" transform="skewY(-18)"/>
+  </g>
+  <!-- Cloud shape (top-right) -->
+  <g filter="url(#heroShadow)">
+    <path d="M580 120 C560 120 550 100 570 92 C565 72 595 68 610 82 C630 75 650 95 640 115 C660 118 655 145 635 145 L570 145 C555 145 545 130 580 120Z" fill="#12203A" stroke="#1E7AE5" stroke-opacity="0.4" stroke-width="1.5"/>
+    <path d="M595 118 L610 118 M600 128 L620 128" stroke="#1E7AE5" stroke-opacity="0.5" stroke-width="1.5" stroke-linecap="round"/>
+    <circle cx="615" cy="110" r="3" fill="#14B8A6"/>
+  </g>
+  <!-- Growth Chart (isometric front-left) -->
+  <g filter="url(#heroShadow)">
+    <path d="M240 400 L240 340 L300 310 L300 370 Z" fill="#151E32"/>
+    <path d="M300 310 L360 340 L360 400 L300 370 Z" fill="#1A2744"/>
+    <path d="M240 340 L300 310 L360 340 L300 370 Z" fill="#12203A" stroke="#0D9488" stroke-opacity="0.5" stroke-width="1.5"/>
+    <rect x="255" y="350" width="12" height="18" rx="2" fill="#334155" transform="skewY(-18)"/>
+    <rect x="272" y="340" width="12" height="28" rx="2" fill="#1565C0" fill-opacity="0.7" transform="skewY(-18)"/>
+    <rect x="289" y="328" width="12" height="40" rx="2" fill="#1E7AE5" transform="skewY(-18)"/>
+    <rect x="306" y="318" width="12" height="50" rx="2" fill="#14B8A6" transform="skewY(-18)"/>
+    <path d="M258 345 L275 330 L292 335 L309 318" stroke="#E8F1FB" stroke-opacity="0.6" stroke-width="1.5" fill="none" transform="skewY(-18)"/>
+  </g>
+  <!-- Floating metric chips -->
+  <rect x="60" y="80" width="130" height="36" rx="10" fill="#12203A" stroke="#1E7AE5" stroke-opacity="0.35"/>
+  <rect x="76" y="92" width="8" height="8" rx="2" fill="#14B8A6"/>
+  <rect x="92" y="93" width="70" height="6" rx="3" fill="#E8F1FB" fill-opacity="0.4"/>
+  <rect x="92" y="104" width="50" height="4" rx="2" fill="#64748B"/>
+  <rect x="620" y="420" width="140" height="36" rx="10" fill="#12203A" stroke="#0D9488" stroke-opacity="0.4"/>
+  <rect x="636" y="432" width="8" height="8" rx="2" fill="#1E7AE5"/>
+  <rect x="652" y="433" width="80" height="6" rx="3" fill="#E8F1FB" fill-opacity="0.4"/>
+  <rect x="652" y="444" width="55" height="4" rx="2" fill="#64748B"/>
+  <!-- Data flow particles -->
+  <circle cx="340" cy="300" r="2.5" fill="#1E7AE5" fill-opacity="0.7"/>
+  <circle cx="460" cy="310" r="2.5" fill="#14B8A6" fill-opacity="0.7"/>
+  <circle cx="380" cy="220" r="2" fill="#E8F1FB" fill-opacity="0.5"/>
+</svg>

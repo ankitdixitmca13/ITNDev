@@ -1,0 +1,50 @@
+# ITN DevTech — solution root
+
+# Secrets & env
+.env
+**/.env
+!**/.env.example
+
+# Frontend
+ITNDev_UI/node_modules/
+ITNDev_UI/dist/
+ITNDev_UI/dist-ssr/
+ITNDev_UI/coverage/
+ITNDev_UI/*.local
+
+# Backend
+ITNDev_API/.venv/
+ITNDev_API/venv/
+ITNDev_API/**/__pycache__/
+**/__pycache__/
+ITNDev_API/.pytest_cache/
+**/.pytest_cache/
+ITNDev_API/.mypy_cache/
+ITNDev_API/.ruff_cache/
+ITNDev_API/.coverage
+ITNDev_API/htmlcov/
+ITNDev_API/coverage/
+ITNDev_API/dist/
+ITNDev_API/build/
+ITNDev_API/*.egg-info/
+*.py[cod]
+
+# Logs, tmp, cache
+*.log
+logs/
+tmp/
+temp/
+.cache/
+*.tmp
+*.temp
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Docker
+*.tar

@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" fill="none" role="img" aria-labelledby="dashTitle dashDesc">
+  <title id="dashTitle">Enterprise CRM and ERP business dashboard</title>
+  <desc id="dashDesc">Premium navy-themed business application with sidebar navigation, KPI metric cards, sales pipeline stages, data table with rows, and analytics chart for enterprise CRM and ERP workflows</desc>
+
+  <defs>
+    <linearGradient id="sd-bg" x1="0" y1="0" x2="900" y2="580" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#050B18"/>
+      <stop offset="1" stop-color="#0A1628"/>
+    </linearGradient>
+    <linearGradient id="sd-blue" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#1E7AE5"/>
+      <stop offset="1" stop-color="#1565C0"/>
+    </linearGradient>
+    <linearGradient id="sd-kpi" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#152238"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+    <filter id="sd-shadow" x="-8%" y="-8%" width="116%" height="116%">
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <rect width="900" height="580" rx="20" fill="url(#sd-bg)"/>
+
+  <!-- Sidebar -->
+  <rect x="0" y="0" width="220" height="580" fill="#06101F" stroke="#1E293B" stroke-width="1"/>
+  <!-- Logo area -->
+  <rect x="24" y="24" width="36" height="36" rx="10" fill="url(#sd-blue)"/>
+  <text x="68" y="40" fill="#F8FAFC" font-family="ui-sans-serif,system-ui,sans-serif" font-size="14" font-weight="700">ITN CRM</text>
+  <text x="68" y="54" fill="#64748B" font-family="ui-sans-serif,system-ui,sans-serif" font-size="9">Enterprise Suite</text>
+  <!-- Nav items -->
+  <g>
+    <rect x="16" y="84" width="188" height="36" rx="10" fill="#1E7AE5" fill-opacity="0.15" stroke="#1E7AE5" stroke-opacity="0.4"/>
+    <rect x="28" y="94" width="16" height="16" rx="4" fill="#1E7AE5" fill-opacity="0.4"/>
+    <rect x="32" y="98" width="8" height="8" rx="2" fill="#1E7AE5"/>
+    <text x="52" y="106" fill="#1E7AE5" font-family="ui-sans-serif,system-ui,sans-serif" font-size="12" font-weight="600">Dashboard</text>
+  </g>
+  <g>
+    <rect x="28" y="138" width="16" height="16" rx="4" fill="#334155"/>
+    <text x="52" y="150" fill="#94A3B8" font-family="ui-sans-serif,system-ui,sans-serif" font-size="12">Contacts</text>
+    <rect x="168" y="138" width="24" height="16" rx="8" fill="#334155"/>
+    <text x="174" y="150" fill="#64748B" font-family="ui-sans-serif,system-ui,sans-serif" font-size="9">248</text>
+  </g>
+  <g>
+    <rect x="28" y="170" width="16" height="16" rx="4" fill="#334155"/>
+    <text x="52" y="182" fill="#94A3B8" font-family="ui-sans-serif,system-ui,sans-serif" font-size="12">Deals</text>
+    <rect x="168" y="170" width="24" height="16" rx="8" fill="#1E7AE5" fill-opacity="0.3"/>
+    <text x="174" y="182" fill="#1E7AE5" font-family="ui-sans-serif,system-ui,sans-serif" font-size="9">42</text>
+  </g>
+  <g>
+    <rect x="28" y="202" width="16" height="16" rx="4" fill="#334155"/>
+    <text x="52" y="214" fill="#94A3B8" font-family="ui-sans-serif,system-ui,sans-serif" font-size="12">Invoices</text>
+  </g>
+  <g>
+    <rect x="28" y="234" width="16" height="16" rx="4" fill="#334155"/>
+    <text x="52" y="246" fill="#94A3B8" font-family="ui-sans-serif,system-ui,sans-serif" font-size="12">Reports</text>
+  </g>
+  <g>
+    <rect x="28" y="266" width="16" height="16" rx="4" fill="#334155"/>
+    <text x="52" y="278" fill="#94A3B8" font-family="ui-sans-serif,system-ui,sans-serif" font-size="12">Settings</text>
+  </g>
+  <!-- User at bottom -->
+  <rect x="16" y="520" width="188" height="44" rx="10" fill="#0F172A" stroke="#334155"/>
+  <rect x="28" y="532" width="20" height="20" rx="6" fill="#1565C0" fill-opacity="0.3" stroke="#1565C0"/>
+  <circle cx="38" cy="540" r="4" fill="#1565C0"/>
+  <text x="56" y="538" fill="#E8F1FB" font-family="ui-sans-serif,system-ui,sans-serif" font-size="11" font-weight="500">Workspace</text>
+  <text x="56" y="552" fill="#64748B" font-family="ui-sans-serif,system-ui,sans-serif" font-size="9">Enterprise Plan</text>
+
+  <!-- Main content area -->
+  <g transform="translate(220,0)">
+    <!-- Top bar -->
+    <rect x="0" y="0" width="680" height="64" fill="#0A1628" stroke="#1E293B" stroke-width="1"/>
+    <text x="28" y="32" fill="#F8FAFC" font-family="ui-sans-serif,system-ui,sans-serif" font-size="18" font-weight="700">Sales Overview</text>
+    <text x="28" y="50" fill="#64748B" font-family="ui-sans-serif,system-ui,sans-serif" font-size="11">Q3 2026 · All regions</text>
+    <rect x="480" y="18" width="180" height="32" rx="10" fill="#0F172A" stroke="#334155"/>
+    <circle cx="500" cy="34" r="6" fill="none" stroke="#64748B" stroke-width="1.5"/>
+    <path d="M505 39L510 44" stroke="#64748B" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="518" y="38" fill="#64748B" font-family="ui-sans-serif,system-ui,sans-serif" font-size="11">Search deals...</text>
+
+    <!-- KPI Cards -->
+    <g filter="url(#sd-shadow)">
+      <rect x="28" y="84" width="148" height="96" rx="14" fill="url(#sd-kpi)" stroke="#334155"/>
+      <text x="44" y="108" fill="#94A3B8" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10">Total Revenue</text>
+      <text x="44" y="136" fill="#F8FAFC" font-family="ui-sans-serif,system-ui,sans-serif" font-size="22" font-weight="700">$284K</text>
+      <rect x="44" y="148" width="48" height="18" rx="6" fill="#10B981" fill-opacity="0.15"/>
+      <text x="52" y="160" fill="#10B981" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" font-weight="600">+12.4%</text>
+
+      <rect x="188" y="84" width="148" height="96" rx="14" fill="url(#sd-kpi)" stroke="#334155"/>
+      <text x="204" y="108" fill="#94A3B8" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10">Active Deals</text>
+      <text x="204" y="136" fill="#F8FAFC" font-family="ui-sans-serif,system-ui,sans-serif" font-size="22" font-weight="700">42</text>
+      <rect x="204" y="148" width="40" height="18" rx="6" fill="#1E7AE5" fill-opacity="0.15"/>
+      <text x="212" y="160" fill="#1E7AE5" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" font-weight="600">8 new</text>
+
+      <rect x="348" y="84" width="148" height="96" rx="14" fill="url(#sd-kpi)" stroke="#334155"/>
+      <text x="364" y="108" fill="#94A3B8" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10">Win Rate</text>
+      <text x="364" y="136" fill="#F8FAFC" font-family="ui-sans-serif,system-ui,sans-serif" font-size="22" font-weight="700">68%</text>
+      <rect x="364" y="148" width="48" height="18" rx="6" fill="#10B981" fill-opacity="0.15"/>
+      <text x="372" y="160" fill="#10B981" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" font-weight="600">+3.2%</text>
+
+      <rect x="508" y="84" width="144" height="96" rx="14" fill="url(#sd-kpi)" stroke="#1E7AE5" stroke-opacity="0.3"/>
+      <text x="524" y="108" fill="#94A3B8" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10">Pipeline Value</text>
+      <text x="524" y="136" fill="#1E7AE5" font-family="ui-sans-serif,system-ui,sans-serif" font-size="22" font-weight="700">$1.2M</text>
+      <rect x="524" y="148" width="56" height="18" rx="6" fill="#1E7AE5" fill-opacity="0.15"/>
+      <text x="532" y="160" fill="#1E7AE5" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" font-weight="600">Forecast</text>
+    </g>
+
+    <!-- Pipeline stages -->
+    <rect x="28" y="200" width="624" height="72" rx="14" fill="#0F172A" stroke="#334155"/>
+    <text x="44" y="222" fill="#94A3B8" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" font-weight="600" letter-spacing="0.06em">SALES PIPELINE</text>
+    <!-- Stage columns -->
+    <g>
+      <rect x="44" y="234" width="100" height="28" rx="8" fill="#334155"/>
+      <text x="56" y="252" fill="#94A3B8" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10">Lead (12)</text>
+      <rect x="156" y="234" width="100" height="28" rx="8" fill="#1E7AE5" fill-opacity="0.3" stroke="#1E7AE5" stroke-opacity="0.5"/>
+      <text x="164" y="252" fill="#1E7AE5" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10">Qualified (8)</text>
+      <rect x="268" y="234" width="100" height="28" rx="8" fill="#334155"/>
+      <text x="278" y="252" fill="#94A3B8" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10">Proposal (6)</text>
+      <rect x="380" y="234" width="100" height="28" rx="8" fill="#334155"/>
+      <text x="396" y="252" fill="#94A3B8" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10">Negotiate (4)</text>
+      <rect x="492" y="234" width="100" height="28" rx="8" fill="#10B981" fill-opacity="0.2" stroke="#10B981" stroke-opacity="0.4"/>
+      <text x="508" y="252" fill="#10B981" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10">Closed (12)</text>
+    </g>
+    <!-- Pipeline progress bar -->
+    <rect x="44" y="268" width="548" height="4" rx="2" fill="#1E293B"/>
+    <rect x="44" y="268" width="120" height="4" rx="2" fill="#64748B"/>
+    <rect x="164" y="268" width="100" height="4" rx="2" fill="#1E7AE5"/>
+    <rect x="264" y="268" width="80" height="4" rx="2" fill="#1565C0"/>
+    <rect x="344" y="268" width="60" height="4" rx="2" fill="#0891B2"/>
+    <rect x="404" y="268" width="188" height="4" rx="2" fill="#10B981"/>
+
+    <!-- Chart + Table split -->
+    <g filter="url(#sd-shadow)">
+      <!-- Analytics chart -->
+      <rect x="28" y="292" width="360" height="260" rx="14" fill="#0F172A" stroke="#334155"/>
+      <text x="44" y="318" fill="#F8FAFC" font-family="ui-sans-serif,system-ui,sans-serif" font-size="12" font-weight="600">Revenue Trend</text>
+      <text x="44" y="334" fill="#64748B" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10">Last 6 months</text>
+      <!-- Y axis -->
+      <line x1="60" y1="350" x2="60" y2="520" stroke="#334155" stroke-width="1"/>
+      <line x1="60" y1="520" x2="360" y2="520" stroke="#334155" stroke-width="1"/>
+      <!-- Grid lines -->
+      <line x1="60" y1="440" x2="360" y2="440" stroke="#1E293B" stroke-width="1"/>
+      <line x1="60" y1="380" x2="360" y2="380" stroke="#1E293B" stroke-width="1"/>
+      <!-- Area chart -->
+      <path d="M80 480L120 460L160 470L200 420L240 400L280 380L320 360L360 340V520H80Z" fill="#1E7AE5" fill-opacity="0.12"/>
+      <path d="M80 480L120 460L160 470L200 420L240 400L280 380L320 360L360 340" stroke="#1E7AE5" stroke-width="2.5" fill="none"/>
+      <circle cx="200" cy="420" r="4" fill="#1E7AE5"/>
+      <circle cx="280" cy="380" r="4" fill="#1E7AE5"/>
+      <circle cx="360" cy="340" r="4" fill="#10B981"/>
+      <!-- X labels -->
+      <text x="100" y="536" fill="#64748B" font-family="ui-sans-serif,system-ui,sans-serif" font-size="9">Mar</text>
+      <text x="160" y="536" fill="#64748B" font-family="ui-sans-serif,system-ui,sans-serif" font-size="9">Apr</text>
+      <text x="220" y="536" fill="#64748B" font-family="ui-sans-serif,system-ui,sans-serif" font-size="9">May</text>
+      <text x="280" y="536" fill="#64748B" font-family="ui-sans-serif,system-ui,sans-serif" font-size="9">Jun</text>
+      <text x="340" y="536" fill="#64748B" font-family="ui-sans-serif,system-ui,sans-serif" font-size="9">Jul</text>
+
+      <!-- Data table -->
+      <rect x="404" y="292" width="248" height="260" rx="14" fill="#0F172A" stroke="#334155"/>
+      <text x="420" y="318" fill="#F8FAFC" font-family="ui-sans-serif,system-ui,sans-serif" font-size="12" font-weight="600">Recent Deals</text>
+      <rect x="420" y="328" width="216" height="24" rx="6" fill="#12203A"/>
+      <text x="432" y="344" fill="#64748B" font-family="ui-sans-serif,system-ui,sans-serif" font-size="9" font-weight="600">COMPANY</text>
+      <text x="540" y="344" fill="#64748B" font-family="ui-sans-serif,system-ui,sans-serif" font-size="9" font-weight="600">VALUE</text>
+      <text x="610" y="344" fill="#64748B" font-family="ui-sans-serif,system-ui,sans-serif" font-size="9" font-weight="600">STAGE</text>
+      <!-- Table rows -->
+      <g>
+        <rect x="420" y="360" width="216" height="36" rx="6" fill="transparent"/>
+        <rect x="428" y="370" width="24" height="16" rx="4" fill="#1565C0" fill-opacity="0.3"/>
+        <text x="460" y="382" fill="#E8F1FB" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10">Acme Corp</text>
+        <text x="540" y="382" fill="#F8FAFC" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" font-weight="500">$48K</text>
+        <rect x="600" y="372" width="28" height="14" rx="4" fill="#1E7AE5" fill-opacity="0.2"/>
+        <text x="604" y="382" fill="#1E7AE5" font-family="ui-sans-serif,system-ui,sans-serif" font-size="8">Prop</text>
+      </g>
+      <g>
+        <line x1="420" y1="396" x2="636" y2="396" stroke="#1E293B"/>
+        <text x="460" y="414" fill="#E8F1FB" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10">Globex Inc</text>
+        <text x="540" y="414" fill="#F8FAFC" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" font-weight="500">$72K</text>
+        <rect x="600" y="404" width="28" height="14" rx="4" fill="#10B981" fill-opacity="0.2"/>
+        <text x="602" y="414" fill="#10B981" font-family="ui-sans-serif,system-ui,sans-serif" font-size="8">Close</text>
+      </g>
+      <g>
+        <line x1="420" y1="428" x2="636" y2="428" stroke="#1E293B"/>
+        <text x="460" y="446" fill="#E8F1FB" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10">Initech Ltd</text>
+        <text x="540" y="446" fill="#F8FAFC" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" font-weight="500">$31K</text>
+        <rect x="600" y="436" width="28" height="14" rx="4" fill="#64748B" fill-opacity="0.3"/>
+        <text x="602" y="446" fill="#94A3B8" font-family="ui-sans-serif,system-ui,sans-serif" font-size="8">Lead</text>
+      </g>
+      <g>
+        <line x1="420" y1="460" x2="636" y2="460" stroke="#1E293B"/>
+        <text x="460" y="478" fill="#E8F1FB" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10">Umbrella Co</text>
+        <text x="540" y="478" fill="#F8FAFC" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" font-weight="500">$95K</text>
+        <rect x="600" y="468" width="28" height="14" rx="4" fill="#F59E0B" fill-opacity="0.2"/>
+        <text x="602" y="478" fill="#F59E0B" font-family="ui-sans-serif,system-ui,sans-serif" font-size="8">Nego</text>
+      </g>
+      <g>
+        <line x1="420" y1="492" x2="636" y2="492" stroke="#1E293B"/>
+        <text x="460" y="510" fill="#E8F1FB" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10">Stark Industries</text>
+        <text x="540" y="510" fill="#F8FAFC" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" font-weight="500">$128K</text>
+        <rect x="600" y="500" width="28" height="14" rx="4" fill="#1E7AE5" fill-opacity="0.2"/>
+        <text x="604" y="510" fill="#1E7AE5" font-family="ui-sans-serif,system-ui,sans-serif" font-size="8">Qual</text>
+      </g>
+      <rect x="420" y="524" width="80" height="20" rx="6" fill="url(#sd-blue)"/>
+      <text x="436" y="538" fill="#FFFFFF" font-family="ui-sans-serif,system-ui,sans-serif" font-size="9" font-weight="600">View all</text>
+    </g>
+  </g>
+</svg>

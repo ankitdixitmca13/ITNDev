@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" fill="none" role="img" aria-labelledby="processTitle processDesc">
+  <title id="processTitle">Five-stage process flow</title>
+  <desc id="processDesc">Five numbered stages connected in a horizontal process flow.</desc>
+  <rect width="900" height="560" rx="16" fill="#EEF4FB"/>
+
+  <!-- Stage 1 -->
+  <g transform="translate(60 200)">
+    <circle cx="60" cy="60" r="56" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+    <circle cx="60" cy="60" r="44" fill="#1E7AE5"/>
+    <text x="60" y="72" text-anchor="middle" fill="#FFFFFF" font-size="36" font-family="system-ui, sans-serif" font-weight="600">1</text>
+  </g>
+
+  <path d="M176 260 H224" stroke="#1E7AE5" stroke-opacity="0.35" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="216,256 228,260 216,264" fill="#1E7AE5" fill-opacity="0.5"/>
+
+  <!-- Stage 2 -->
+  <g transform="translate(224 200)">
+    <circle cx="60" cy="60" r="56" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+    <circle cx="60" cy="60" r="44" fill="#12203A"/>
+    <text x="60" y="72" text-anchor="middle" fill="#FFFFFF" font-size="36" font-family="system-ui, sans-serif" font-weight="600">2</text>
+  </g>
+
+  <path d="M340 260 H388" stroke="#1E7AE5" stroke-opacity="0.35" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="380,256 392,260 380,264" fill="#1E7AE5" fill-opacity="0.5"/>
+
+  <!-- Stage 3 -->
+  <g transform="translate(388 200)">
+    <circle cx="60" cy="60" r="56" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+    <circle cx="60" cy="60" r="44" fill="#1E7AE5"/>
+    <text x="60" y="72" text-anchor="middle" fill="#FFFFFF" font-size="36" font-family="system-ui, sans-serif" font-weight="600">3</text>
+  </g>
+
+  <path d="M504 260 H552" stroke="#1E7AE5" stroke-opacity="0.35" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="544,256 556,260 544,264" fill="#1E7AE5" fill-opacity="0.5"/>
+
+  <!-- Stage 4 -->
+  <g transform="translate(552 200)">
+    <circle cx="60" cy="60" r="56" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+    <circle cx="60" cy="60" r="44" fill="#12203A"/>
+    <text x="60" y="72" text-anchor="middle" fill="#FFFFFF" font-size="36" font-family="system-ui, sans-serif" font-weight="600">4</text>
+  </g>
+
+  <path d="M668 260 H716" stroke="#1E7AE5" stroke-opacity="0.35" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="708,256 720,260 708,264" fill="#1E7AE5" fill-opacity="0.5"/>
+
+  <!-- Stage 5 -->
+  <g transform="translate(716 200)">
+    <circle cx="60" cy="60" r="56" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+    <circle cx="60" cy="60" r="44" fill="#14B8A6"/>
+    <text x="60" y="72" text-anchor="middle" fill="#FFFFFF" font-size="36" font-family="system-ui, sans-serif" font-weight="600">5</text>
+  </g>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" fill="none" role="img" aria-labelledby="orchTitle orchDesc">
+  <title id="orchTitle">AI orchestration workflow</title>
+  <desc id="orchDesc">Multi-step AI orchestration from trigger through agents to action.</desc>
+  <rect width="900" height="560" rx="16" fill="#EEF4FB"/>
+
+  <!-- Trigger -->
+  <g transform="translate(60 220)">
+    <circle cx="48" cy="48" r="40" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+    <path d="M48 24 V48 L64 56" stroke="#1E7AE5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="48" cy="48" r="4" fill="#1E7AE5"/>
+  </g>
+
+  <path d="M148 268 H200" stroke="#1E7AE5" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Orchestrator -->
+  <g transform="translate(200 200)">
+    <rect width="120" height="120" rx="16" fill="#12203A"/>
+    <circle cx="60" cy="52" r="28" fill="#1A3050" stroke="#38BDF8" stroke-width="2"/>
+    <rect x="44" y="36" width="32" height="32" rx="6" fill="#1E7AE5"/>
+    <path d="M52 44 L60 52 L68 44 M52 60 L60 52 L68 60" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+    <rect x="24" y="92" width="72" height="8" rx="3" fill="#334155"/>
+  </g>
+
+  <!-- Agent branches -->
+  <path d="M320 240 V160 M320 240 V320 M320 240 H380" stroke="#1E7AE5" stroke-opacity="0.3" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Agent A -->
+  <g transform="translate(380 120)">
+    <rect width="100" height="80" rx="12" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+    <circle cx="32" cy="40" r="16" fill="#1E7AE5"/>
+    <rect x="56" y="28" width="32" height="6" rx="2" fill="#E2E8F0"/>
+    <rect x="56" y="42" width="24" height="6" rx="2" fill="#E2E8F0"/>
+  </g>
+
+  <!-- Agent B -->
+  <g transform="translate(380 200)">
+    <rect width="100" height="80" rx="12" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+    <circle cx="32" cy="40" r="16" fill="#12203A"/>
+    <rect x="56" y="28" width="32" height="6" rx="2" fill="#E2E8F0"/>
+    <rect x="56" y="42" width="24" height="6" rx="2" fill="#E2E8F0"/>
+  </g>
+
+  <!-- Agent C -->
+  <g transform="translate(380 320)">
+    <rect width="100" height="80" rx="12" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+    <circle cx="32" cy="40" r="16" fill="#38BDF8"/>
+    <rect x="56" y="28" width="32" height="6" rx="2" fill="#E2E8F0"/>
+    <rect x="56" y="42" width="24" height="6" rx="2" fill="#E2E8F0"/>
+  </g>
+
+  <path d="M480 260 H540" stroke="#1E7AE5" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Merge -->
+  <g transform="translate(540 220)">
+    <circle cx="40" cy="48" r="32" fill="#1A3050" stroke="#38BDF8" stroke-width="2"/>
+    <path d="M28 48 H52 M40 36 V60" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <path d="M612 268 H680" stroke="#1E7AE5" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Action -->
+  <g transform="translate(680 200)">
+    <rect width="160" height="120" rx="16" fill="#1E7AE5"/>
+    <path d="M56 48 L72 64 L104 32" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <rect x="32" y="80" width="96" height="12" rx="4" fill="#FFFFFF" fill-opacity="0.25"/>
+  </g>
+</svg>

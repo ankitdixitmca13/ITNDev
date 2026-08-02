@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" fill="none" role="img" aria-labelledby="consultTitle consultDesc">
+  <title id="consultTitle">Virtual consultation</title>
+  <desc id="consultDesc">Video call consultation between client and expert.</desc>
+  <rect width="900" height="560" rx="16" fill="#EEF4FB"/>
+
+  <!-- Main video window -->
+  <g transform="translate(120 80)">
+    <rect width="480" height="320" rx="16" fill="#12203A"/>
+    <rect x="16" y="16" width="448" height="288" rx="12" fill="#1A3050"/>
+    <circle cx="240" cy="144" r="56" fill="#0A1628" stroke="#38BDF8" stroke-width="2"/>
+    <circle cx="240" cy="128" r="20" fill="#38BDF8"/>
+    <path d="M200 176 C200 156 216 144 240 144 C264 144 280 156 280 176" fill="#12203A" stroke="#38BDF8" stroke-width="2"/>
+    <!-- PiP -->
+    <rect x="360" y="240" width="96" height="72" rx="8" fill="#0A1628" stroke="#93C5FD" stroke-width="2"/>
+    <circle cx="408" cy="268" r="14" fill="#1E7AE5"/>
+    <path d="M394 288 C394 278 400 272 408 272 C416 272 422 278 422 288" fill="#12203A"/>
+  </g>
+
+  <!-- Side panel -->
+  <g transform="translate(640 80)">
+    <rect width="160" height="320" rx="16" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+    <circle cx="80" cy="64" r="32" fill="#1A3050"/>
+    <circle cx="80" cy="56" r="12" fill="#38BDF8"/>
+    <path d="M56 80 C56 68 66 60 80 60 C94 60 104 68 104 80" fill="#12203A"/>
+    <rect x="32" y="112" width="96" height="8" rx="3" fill="#E2E8F0"/>
+    <rect x="32" y="132" width="72" height="8" rx="3" fill="#E2E8F0"/>
+    <rect x="32" y="168" width="96" height="36" rx="8" fill="#1E7AE5"/>
+    <rect x="32" y="220" width="96" height="36" rx="8" fill="#EEF4FB" stroke="#93C5FD" stroke-width="1.5"/>
+  </g>
+
+  <!-- Controls -->
+  <g transform="translate(280 440)">
+    <circle cx="40" cy="40" r="32" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+    <rect x="28" y="32" width="24" height="16" rx="4" fill="#12203A"/>
+    <circle cx="140" cy="40" r="32" fill="#1E7AE5"/>
+    <path d="M128 32 C128 24 134 20 140 20 C146 20 152 24 152 32 V48 C152 56 146 60 140 60 C134 60 128 56 128 48 Z" fill="#FFFFFF"/>
+    <rect x="136" y="44" width="8" height="12" rx="2" fill="#FFFFFF"/>
+    <circle cx="240" cy="40" r="32" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+    <path d="M228 28 L252 52 M252 28 L228 52" stroke="#EF4444" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

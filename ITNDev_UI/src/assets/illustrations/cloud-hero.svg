@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" fill="none" role="img" aria-labelledby="cloudHeroTitle cloudHeroDesc">
+  <title id="cloudHeroTitle">Enterprise cloud infrastructure architecture</title>
+  <desc id="cloudHeroDesc">Premium isometric cloud architecture with control plane, compute servers, Docker containers, backup vault, multi-region cloud badges, migration paths, security shield, and monitoring observability stack</desc>
+
+  <defs>
+    <linearGradient id="ch-bg" x1="0" y1="0" x2="960" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#06101F"/>
+      <stop offset="1" stop-color="#0A1628"/>
+    </linearGradient>
+    <linearGradient id="ch-cyan" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="ch-surface" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#152238"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="ch-glow" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#22D3EE" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#0284C7" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="ch-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+    <filter id="ch-glow-f" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="ch-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" stroke="#22D3EE" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <marker id="ch-arr" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#22D3EE"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="620" rx="28" fill="url(#ch-bg)"/>
+  <rect width="960" height="620" rx="28" fill="url(#ch-grid)"/>
+  <circle cx="820" cy="80" r="130" fill="#22D3EE" fill-opacity="0.07"/>
+  <circle cx="120" cy="540" r="150" fill="#0284C7" fill-opacity="0.1"/>
+  <ellipse cx="480" cy="580" rx="360" ry="40" fill="#000" fill-opacity="0.35"/>
+
+  <!-- Cloud Control Plane - isometric platform -->
+  <g filter="url(#ch-shadow)">
+    <path d="M280 118 L520 118 L600 78 L360 78 Z" fill="#164E63" stroke="#22D3EE" stroke-width="1.5" stroke-opacity="0.6"/>
+    <path d="M360 78 L600 78 L600 108 L360 108 Z" fill="#0E7490" stroke="#22D3EE" stroke-width="1.5" stroke-opacity="0.5"/>
+    <path d="M280 118 L360 108 L600 108 L520 118 Z" fill="#155E75" stroke="#22D3EE" stroke-width="1.5"/>
+    <path d="M340 120C340 88 366 62 398 62C408 40 432 24 460 24C504 24 540 60 540 104C568 104 590 126 590 154C590 182 568 204 540 204H370C342 204 320 182 320 154C320 134 330 120 340 120Z" fill="#0B1B33" stroke="url(#ch-cyan)" stroke-width="2"/>
+    <text x="378" y="108" fill="#E0F2FE" font-family="ui-sans-serif,system-ui,sans-serif" font-size="15" font-weight="700">Cloud Control Plane</text>
+    <text x="388" y="128" fill="#67E8F9" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10.5">Orchestration ù Identity ù Network Policy</text>
+    <!-- Mini nodes on platform -->
+    <circle cx="350" cy="148" r="5" fill="#22D3EE"/><circle cx="380" cy="148" r="5" fill="#22D3EE" fill-opacity="0.5"/>
+    <circle cx="520" cy="148" r="5" fill="#22D3EE"/><circle cx="550" cy="148" r="5" fill="#22D3EE" fill-opacity="0.5"/>
+    <path d="M355 148H375M525 148H545" stroke="#22D3EE" stroke-opacity="0.4" stroke-width="1.5"/>
+  </g>
+
+  <!-- Region badges -->
+  <g>
+    <rect x="620" y="52" width="72" height="28" rx="8" fill="#0F172A" stroke="#FF9900" stroke-opacity="0.7" stroke-width="1.5"/>
+    <text x="632" y="71" fill="#FF9900" font-family="ui-sans-serif,system-ui,sans-serif" font-size="11" font-weight="700">AWS</text>
+    <rect x="702" y="52" width="72" height="28" rx="8" fill="#0F172A" stroke="#0078D4" stroke-opacity="0.7" stroke-width="1.5"/>
+    <text x="710" y="71" fill="#0078D4" font-family="ui-sans-serif,system-ui,sans-serif" font-size="11" font-weight="700">Azure</text>
+    <rect x="784" y="52" width="72" height="28" rx="8" fill="#0F172A" stroke="#4285F4" stroke-opacity="0.7" stroke-width="1.5"/>
+    <text x="798" y="71" fill="#4285F4" font-family="ui-sans-serif,system-ui,sans-serif" font-size="11" font-weight="700">GCP</text>
+    <path d="M656 80V95M738 80V95M820 80V95" stroke="#334155" stroke-width="1.5" stroke-dasharray="3 3"/>
+  </g>
+
+  <!-- Migration arrows from cloud -->
+  <g stroke="#22D3EE" stroke-width="2" fill="none" stroke-linecap="round">
+    <path d="M400 204V228" stroke-opacity="0.5" stroke-dasharray="5 4"/>
+    <path d="M480 204V228" stroke-opacity="0.5" stroke-dasharray="5 4"/>
+    <path d="M560 204V228" stroke-opacity="0.5" stroke-dasharray="5 4"/>
+    <path d="M640 80L640 115" marker-end="url(#ch-arr)"/>
+    <path d="M720 80L720 115" marker-end="url(#ch-arr)"/>
+    <path d="M800 80L800 115" marker-end="url(#ch-arr)"/>
+  </g>
+
+  <!-- Isometric Server Rack -->
+  <g filter="url(#ch-shadow)" transform="translate(48,238)">
+    <path d="M0 80 L70 80 L70 0 L0 0 Z" fill="#0B1525"/>
+    <path d="M70 0 L98 16 L98 96 L70 80 Z" fill="#111827"/>
+    <path d="M0 0 L28 16 L98 16 L70 0 Z" fill="#1E293B"/>
+    <rect x="8" y="12" width="54" height="14" rx="4" fill="#0284C7"/>
+    <rect x="8" y="32" width="54" height="10" rx="3" fill="#334155"/>
+    <rect x="8" y="48" width="54" height="10" rx="3" fill="#334155"/>
+    <rect x="8" y="64" width="54" height="10" rx="3" fill="#334155"/>
+    <circle cx="58" cy="18" r="3" fill="#22D3EE"/>
+    <circle cx="58" cy="37" r="3" fill="#10B981"/>
+    <circle cx="58" cy="53" r="3" fill="#10B981"/>
+    <text x="0" y="112" fill="#94A3B8" font-family="ui-sans-serif,system-ui,sans-serif" font-size="11" font-weight="600">Compute Servers</text>
+  </g>
+
+  <!-- Isometric Docker stack -->
+  <g filter="url(#ch-shadow)" transform="translate(168,248)">
+    <!-- Container 3 (back) -->
+    <path d="M40 70 L100 70 L100 30 L40 30 Z" fill="#083344"/>
+    <path d="M100 30 L124 42 L124 82 L100 70 Z" fill="#0C4A6E"/>
+    <path d="M40 30 L64 42 L124 42 L100 30 Z" fill="#155E75"/>
+    <!-- Container 2 -->
+    <path d="M20 50 L80 50 L80 10 L20 10 Z" fill="#0E7490"/>
+    <path d="M80 10 L104 22 L104 62 L80 50 Z" fill="#155E75"/>
+    <path d="M20 10 L44 22 L104 22 L80 10 Z" fill="#0891B2"/>
+    <!-- Container 1 (front) -->
+    <path d="M0 30 L60 30 L60 -10 L0 -10 Z" fill="#22D3EE" fill-opacity="0.25" stroke="#22D3EE" stroke-width="1"/>
+    <path d="M60 -10 L84 2 L84 42 L60 30 Z" fill="#0284C7"/>
+    <path d="M0 -10 L24 2 L84 2 L60 -10 Z" fill="#67E8F9" fill-opacity="0.35"/>
+    <text x="12" y="18" fill="#E0F2FE" font-family="ui-monospace,monospace" font-size="8" font-weight="600">K8s</text>
+    <text x="0" y="92" fill="#94A3B8" font-family="ui-sans-serif,system-ui,sans-serif" font-size="11" font-weight="600">Docker / Containers</text>
+  </g>
+
+  <!-- Load Balancer / API Gateway isometric -->
+  <g filter="url(#ch-shadow)" transform="translate(310,248)">
+    <path d="M0 70 L90 70 L90 0 L0 0 Z" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+    <path d="M90 0 L118 14 L118 84 L90 70 Z" fill="#111827"/>
+    <path d="M0 0 L28 14 L118 14 L90 0 Z" fill="#1A2D4D"/>
+    <path d="M18 38H72" stroke="#22D3EE" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M28 28L18 38L28 48" stroke="#22D3EE" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M62 28L72 38L62 48" stroke="#67E8F9" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <rect x="28" y="52" width="34" height="12" rx="4" fill="#0891B2"/>
+    <text x="0" y="102" fill="#94A3B8" font-family="ui-sans-serif,system-ui,sans-serif" font-size="11" font-weight="600">API Gateway</text>
+  </g>
+
+  <!-- Isometric Database cluster -->
+  <g filter="url(#ch-shadow)" transform="translate(448,238)">
+    <ellipse cx="50" cy="28" rx="38" ry="14" fill="#1E293B" stroke="#22D3EE" stroke-width="1.5"/>
+    <path d="M12 28V72C12 82 28 90 50 90C72 90 88 82 88 72V28" stroke="#22D3EE" stroke-width="1.5" fill="#0F172A"/>
+    <ellipse cx="50" cy="48" rx="38" ry="14" fill="none" stroke="#22D3EE" stroke-width="1" stroke-opacity="0.6"/>
+    <ellipse cx="50" cy="68" rx="38" ry="14" fill="none" stroke="#22D3EE" stroke-width="1" stroke-opacity="0.6"/>
+    <ellipse cx="50" cy="88" rx="38" ry="14" fill="none" stroke="#22D3EE" stroke-width="1" stroke-opacity="0.4"/>
+    <circle cx="50" cy="28" r="6" fill="#22D3EE" fill-opacity="0.5"/>
+    <text x="8" y="112" fill="#94A3B8" font-family="ui-sans-serif,system-ui,sans-serif" font-size="11" font-weight="600">Managed Database</text>
+  </g>
+
+  <!-- Backup Vault isometric -->
+  <g filter="url(#ch-shadow)" transform="translate(580,242)">
+    <path d="M0 76 L76 76 L76 0 L0 0 Z" fill="#0F172A"/>
+    <path d="M76 0 L100 12 L100 88 L76 76 Z" fill="#111827"/>
+    <path d="M0 0 L24 12 L100 12 L76 0 Z" fill="#14532D"/>
+    <rect x="28" y="24" width="20" height="36" rx="4" fill="#166534" stroke="#10B981" stroke-width="1.5"/>
+    <circle cx="38" cy="42" r="6" fill="none" stroke="#10B981" stroke-width="2"/>
+    <path d="M38 42V48" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+    <rect x="8" y="58" width="60" height="8" rx="3" fill="#334155"/>
+    <text x="4" y="104" fill="#94A3B8" font-family="ui-sans-serif,system-ui,sans-serif" font-size="11" font-weight="600">Backup Vault</text>
+  </g>
+
+  <!-- CDN / Edge isometric -->
+  <g filter="url(#ch-shadow)" transform="translate(710,248)">
+    <path d="M0 64 L72 64 L72 0 L0 0 Z" fill="#0F172A" stroke="#334155"/>
+    <path d="M72 0 L96 12 L96 76 L72 64 Z" fill="#111827"/>
+    <path d="M0 0 L24 12 L96 12 L72 0 Z" fill="#1A2D4D"/>
+    <circle cx="36" cy="32" r="16" fill="none" stroke="#22D3EE" stroke-width="1.5"/>
+    <path d="M36 20V32L44 40" stroke="#22D3EE" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M12 52H60" stroke="#334155" stroke-width="1"/>
+    <text x="4" y="88" fill="#94A3B8" font-family="ui-sans-serif,system-ui,sans-serif" font-size="11" font-weight="600">CDN Edge</text>
+  </g>
+
+  <!-- Horizontal data flow connectors -->
+  <g stroke="#22D3EE" stroke-opacity="0.35" stroke-width="1.5" fill="none">
+    <path d="M146 290H168M292 290H310M400 290H448M538 290H580M656 290H710"/>
+    <circle cx="157" cy="290" r="3" fill="#22D3EE"/>
+    <circle cx="406" cy="290" r="3" fill="#22D3EE"/>
+    <circle cx="623" cy="290" r="3" fill="#22D3EE"/>
+  </g>
+
+  <!-- Bottom strip: Security / Backups / Monitoring -->
+  <g filter="url(#ch-shadow)">
+    <!-- Security Shield -->
+    <rect x="48" y="468" width="268" height="112" rx="16" fill="url(#ch-surface)" stroke="#334155" stroke-width="1.5"/>
+    <path d="M88 508C88 492 108 482 128 476C148 482 168 492 168 508V528C168 548 128 560 128 560C128 560 88 548 88 528V508Z" fill="#0F172A" stroke="#F59E0B" stroke-width="2"/>
+    <path d="M118 520L126 528L142 512" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="188" y="508" fill="#F8FAFC" font-family="ui-sans-serif,system-ui,sans-serif" font-size="14" font-weight="700">Security</text>
+    <text x="188" y="530" fill="#94A3B8" font-family="ui-sans-serif,system-ui,sans-serif" font-size="11">WAF ù Zero Trust ù Encryption</text>
+    <rect x="188" y="544" width="52" height="6" rx="3" fill="#334155"/>
+    <rect x="188" y="544" width="38" height="6" rx="3" fill="#F59E0B"/>
+
+    <!-- Migration -->
+    <rect x="346" y="468" width="268" height="112" rx="16" fill="url(#ch-surface)" stroke="#334155" stroke-width="1.5"/>
+    <path d="M386 528H466" stroke="#22D3EE" stroke-width="2.5"/>
+    <path d="M452 514L466 528L452 542" stroke="#22D3EE" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <rect x="386" y="516" width="28" height="24" rx="6" fill="#0E7490" stroke="#22D3EE" stroke-width="1"/>
+    <rect x="476" y="516" width="28" height="24" rx="6" fill="#155E75" stroke="#67E8F9" stroke-width="1"/>
+    <text x="520" y="508" fill="#F8FAFC" font-family="ui-sans-serif,system-ui,sans-serif" font-size="14" font-weight="700">Migration</text>
+    <text x="520" y="530" fill="#94A3B8" font-family="ui-sans-serif,system-ui,sans-serif" font-size="11">Lift-and-shift ù Re-platform</text>
+    <text x="520" y="552" fill="#67E8F9" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10">Active sync ù 99.9% uptime</text>
+
+    <!-- Monitoring -->
+    <rect x="644" y="468" width="268" height="112" rx="16" fill="url(#ch-surface)" stroke="#334155" stroke-width="1.5"/>
+    <rect x="676" y="492" width="200" height="56" rx="10" fill="#0B1525" stroke="#22D3EE" stroke-opacity="0.3"/>
+    <path d="M688 532L712 516L736 524L760 504L784 512L808 496L860 488" stroke="#22D3EE" stroke-width="2" fill="none" filter="url(#ch-glow-f)"/>
+    <circle cx="712" cy="516" r="3" fill="#22D3EE"/>
+    <circle cx="760" cy="504" r="3" fill="#22D3EE"/>
+    <circle cx="808" cy="496" r="3" fill="#67E8F9"/>
+    <text x="676" y="508" fill="#F8FAFC" font-family="ui-sans-serif,system-ui,sans-serif" font-size="14" font-weight="700">Monitoring</text>
+    <text x="788" y="562" fill="#94A3B8" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10">Metrics ù Logs ù Alerts</text>
+  </g>
+
+  <!-- Decorative connection lines to bottom -->
+  <path d="M128 350V468M480 350V468M780 350V468" stroke="#334155" stroke-width="1" stroke-dasharray="4 4"/>
+</svg>

@@ -1,0 +1,248 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Brand blues */
+  --blue-50: #f3f7fc;
+  --blue-100: #e8f1fb;
+  --blue-200: #c5daf5;
+  --blue-500: #1e7ae5;
+  --blue-600: #1565c0;
+  --blue-700: #0b4f9c;
+
+  /* Navy system */
+  --navy-950: #050b18;
+  --navy-900: #0a1628;
+  --navy-800: #12203a;
+  --navy-700: #1a2d4d;
+
+  /* Surfaces & ink */
+  --surface: #ffffff;
+  --surface-muted: #f1f4f8;
+  --surface-elevated: #ffffff;
+  --ink: #0a1628;
+  --ink-muted: #475569;
+  --ink-subtle: #94a3b8;
+  --ink-inverse: #ffffff;
+
+  /* Accents */
+  --accent-teal: #0d9488;
+  --accent-amber: #d97706;
+
+  /* Layout — slim enterprise header */
+  --header-height: 3.75rem;
+  --focus-ring: 0 0 0 3px rgba(30, 122, 229, 0.35);
+}
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+
+  body {
+    @apply m-0 min-h-screen bg-surface font-sans text-body text-ink antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  #root {
+    @apply min-h-screen;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply m-0 text-ink;
+  }
+
+  p {
+    @apply m-0;
+  }
+
+  a {
+    @apply text-inherit no-underline;
+  }
+
+  img,
+  svg {
+    @apply max-w-full;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    @apply font-sans;
+  }
+
+  :focus-visible {
+    outline: none;
+    box-shadow: var(--focus-ring);
+  }
+
+  ::selection {
+    background: var(--blue-100);
+    color: var(--navy-900);
+  }
+}
+
+@layer components {
+  .skip-link {
+    @apply absolute left-4 top-0 z-[100] -translate-y-full rounded-md bg-brand-600 px-4 py-2 text-caption text-white transition-transform duration-200 focus:translate-y-4;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* Consistent paragraph measure (≤720px) */
+  .text-measure {
+    @apply max-w-prose;
+  }
+
+  /*
+   * Enterprise stack rhythm (16 / 24 / 32):
+   * eyebrow → heading → subtitle → content → CTA
+   */
+  .stack-heading {
+    @apply flex flex-col;
+  }
+
+  .stack-heading > * + * {
+    @apply mt-3;
+  }
+
+  .stack-heading > :where(p.text-lead, .text-lead) + :where(ul, ol, p:not(.text-overline)) {
+    @apply mt-5;
+  }
+
+  .stack-heading > .cta-row {
+    @apply mt-6;
+  }
+
+  /* Responsive hero H1 — 32 / 40 / 48 / 52 */
+  .text-display,
+  .text-heading-1 {
+    font-size: 2rem !important;
+    line-height: 1.15 !important;
+    letter-spacing: -0.025em;
+    font-weight: 700;
+  }
+
+  @media (min-width: 768px) {
+    .text-display,
+    .text-heading-1 {
+      font-size: 2.5rem !important; /* 40 */
+    }
+  }
+
+  @media (min-width: 1280px) {
+    .text-display,
+    .text-heading-1 {
+      font-size: 3rem !important; /* 48 */
+    }
+  }
+
+  @media (min-width: 1440px) {
+    .text-display,
+    .text-heading-1 {
+      font-size: 3.25rem !important; /* 52 */
+    }
+  }
+
+  /* Section headings — 28 → 34 → 38 */
+  .text-heading-2 {
+    font-size: 1.75rem !important;
+    line-height: 1.25 !important;
+  }
+
+  @media (min-width: 768px) {
+    .text-heading-2 {
+      font-size: 2.125rem !important; /* 34 */
+    }
+  }
+
+  @media (min-width: 1280px) {
+    .text-heading-2 {
+      font-size: 2.375rem !important; /* 38 */
+    }
+  }
+
+  /* Card headings — 20 → 22 */
+  .text-heading-3 {
+    font-size: 1.25rem !important;
+  }
+
+  @media (min-width: 768px) {
+    .text-heading-3 {
+      font-size: 1.375rem !important; /* 22 */
+    }
+  }
+
+  .list-readable {
+    @apply space-y-4; /* 16 */
+  }
+
+  .list-readable li {
+    @apply leading-relaxed;
+  }
+
+  /* Standard media frame — photos, diagrams, illustrations */
+  .media-frame {
+    @apply overflow-hidden rounded-2xl;
+  }
+
+  /* Equal card chrome — 24px (8px system) */
+  .card-pad {
+    @apply p-6;
+  }
+
+  /* Shared page / home hero rhythm — 80 / 64 */
+  .page-hero {
+    @apply pt-20 pb-16;
+  }
+
+  .hairline {
+    @apply border-gray-200/80;
+  }
+}
+
+@layer utilities {
+  .bg-grid-soft {
+    background-image:
+      linear-gradient(to right, rgba(10, 22, 40, 0.04) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(10, 22, 40, 0.04) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+
+  .bg-navy-glow {
+    background:
+      radial-gradient(ellipse 80% 50% at 50% -20%, rgba(30, 122, 229, 0.28), transparent),
+      var(--navy-900);
+  }
+}

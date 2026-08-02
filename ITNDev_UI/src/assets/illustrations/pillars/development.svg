@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" fill="none" role="img" aria-labelledby="pillarDevTitle pillarDevDesc">
+  <title id="pillarDevTitle">Software development</title>
+  <desc id="pillarDevDesc">Laptop, browser, API, and database connected in a simple vertical flow.</desc>
+  <rect width="720" height="450" rx="16" fill="#EEF4FB"/>
+
+  <path d="M360 78 V372" stroke="#1E7AE5" stroke-opacity="0.28" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Laptop -->
+  <g transform="translate(316 44)">
+    <rect x="8" y="8" width="80" height="52" rx="6" fill="#12203A"/>
+    <rect x="14" y="14" width="68" height="38" rx="3" fill="#1A3050"/>
+    <path d="M4 64 H92 L96 72 H0 Z" fill="#0A1628"/>
+    <rect x="38" y="66" width="20" height="4" rx="2" fill="#334155"/>
+  </g>
+
+  <!-- Browser -->
+  <g transform="translate(312 132)">
+    <rect width="96" height="64" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+    <rect x="0" y="0" width="96" height="18" rx="10" fill="#12203A"/>
+    <rect x="0" y="10" width="96" height="8" fill="#12203A"/>
+    <circle cx="14" cy="9" r="3" fill="#EF4444"/>
+    <circle cx="26" cy="9" r="3" fill="#FBBF24"/>
+    <circle cx="38" cy="9" r="3" fill="#14B8A6"/>
+    <rect x="14" y="30" width="68" height="6" rx="2" fill="#E2E8F0"/>
+    <rect x="14" y="42" width="48" height="6" rx="2" fill="#E2E8F0"/>
+  </g>
+
+  <!-- API -->
+  <g transform="translate(324 228)">
+    <rect width="72" height="52" rx="12" fill="#1E7AE5"/>
+    <path d="M20 18 L32 26 L20 34 Z" fill="#FFFFFF"/>
+    <path d="M52 18 L40 26 L52 34 Z" fill="#FFFFFF"/>
+    <path d="M30 38 H42" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Database -->
+  <g transform="translate(332 312)">
+    <ellipse cx="28" cy="14" rx="28" ry="10" fill="#12203A"/>
+    <path d="M0 14 V46 C0 51.5 12.5 56 28 56 C43.5 56 56 51.5 56 46 V14" fill="#1A3050"/>
+    <ellipse cx="28" cy="14" rx="28" ry="10" fill="none" stroke="#38BDF8" stroke-width="2"/>
+    <path d="M0 28 C0 33.5 12.5 38 28 38 C43.5 38 56 33.5 56 28" stroke="#38BDF8" stroke-width="1.5" fill="none"/>
+    <path d="M0 42 C0 47.5 12.5 52 28 52 C43.5 52 56 47.5 56 42" stroke="#38BDF8" stroke-width="1.5" fill="none"/>
+  </g>
+</svg>

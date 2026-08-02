@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" fill="none" role="img" aria-labelledby="ragTitle ragDesc">
+  <title id="ragTitle">RAG pipeline</title>
+  <desc id="ragDesc">Documents to LLM to answer retrieval-augmented generation flow.</desc>
+  <rect width="900" height="560" rx="16" fill="#EEF4FB"/>
+
+  <!-- Documents -->
+  <g transform="translate(80 180)">
+    <rect x="0" y="16" width="120" height="144" rx="12" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+    <rect x="16" y="8" width="120" height="144" rx="12" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+    <rect x="32" y="0" width="120" height="144" rx="12" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+    <rect x="48" y="36" width="72" height="6" rx="2" fill="#E2E8F0"/>
+    <rect x="48" y="52" width="88" height="6" rx="2" fill="#E2E8F0"/>
+    <rect x="48" y="68" width="64" height="6" rx="2" fill="#E2E8F0"/>
+    <rect x="48" y="84" width="80" height="6" rx="2" fill="#E2E8F0"/>
+    <rect x="48" y="100" width="56" height="6" rx="2" fill="#E2E8F0"/>
+  </g>
+
+  <path d="M272 260 H340" stroke="#1E7AE5" stroke-opacity="0.35" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="332,256 344,260 332,264" fill="#1E7AE5" fill-opacity="0.5"/>
+
+  <!-- LLM -->
+  <g transform="translate(340 180)">
+    <rect width="220" height="160" rx="16" fill="#12203A"/>
+    <rect x="24" y="24" width="172" height="112" rx="12" fill="#1A3050" stroke="#38BDF8" stroke-width="2"/>
+    <circle cx="72" cy="72" r="20" fill="#1E7AE5"/>
+    <circle cx="148" cy="72" r="20" fill="#1E7AE5"/>
+    <circle cx="110" cy="108" r="20" fill="#1E7AE5"/>
+    <path d="M88 72 H132 M72 88 L110 108 L148 88" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <path d="M560 260 H628" stroke="#1E7AE5" stroke-opacity="0.35" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="620,256 632,260 620,264" fill="#1E7AE5" fill-opacity="0.5"/>
+
+  <!-- Answer -->
+  <g transform="translate(628 180)">
+    <rect width="200" height="160" rx="16" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+    <path d="M32 48 L48 48 C56 48 64 40 64 32 C64 24 56 16 48 16 L32 16 L32 48 Z" fill="#1E7AE5" fill-opacity="0.15" stroke="#1E7AE5" stroke-width="2"/>
+    <rect x="32" y="72" width="136" height="8" rx="3" fill="#12203A"/>
+    <rect x="32" y="92" width="112" height="8" rx="3" fill="#CBD5E1"/>
+    <rect x="32" y="112" width="96" height="8" rx="3" fill="#CBD5E1"/>
+    <rect x="32" y="132" width="120" height="8" rx="3" fill="#CBD5E1"/>
+  </g>
+</svg>

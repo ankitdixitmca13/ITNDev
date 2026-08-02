@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" fill="none" role="img" aria-labelledby="mcpTitle mcpDesc">
+  <title id="mcpTitle">MCP tool integration</title>
+  <desc id="mcpDesc">Tools connected to central AI hub via MCP protocol.</desc>
+  <rect width="900" height="560" rx="16" fill="#EEF4FB"/>
+
+  <!-- Central AI -->
+  <g transform="translate(370 200)">
+    <circle cx="80" cy="80" r="72" fill="#12203A"/>
+    <rect x="56" y="56" width="48" height="48" rx="10" fill="#1E7AE5"/>
+    <path d="M68 68 L80 80 L92 68 M68 92 L80 80 L92 92" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Connection lines -->
+  <path d="M450 200 V120 M450 200 V280 M370 280 H280 M530 280 H620 M450 280 V360" stroke="#1E7AE5" stroke-opacity="0.3" stroke-width="2" stroke-linecap="round"/>
+  <path d="M280 280 H200 M620 280 H700 M450 360 V440" stroke="#1E7AE5" stroke-opacity="0.3" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Tool: API -->
+  <g transform="translate(160 88)">
+    <rect width="80" height="64" rx="12" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+    <path d="M20 24 L32 32 L20 40 Z" fill="#1E7AE5"/>
+    <path d="M60 24 L48 32 L60 40 Z" fill="#1E7AE5"/>
+    <path d="M30 48 H50" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Tool: Database -->
+  <g transform="translate(660 88)">
+    <rect width="80" height="64" rx="12" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+    <ellipse cx="40" cy="22" rx="24" ry="8" fill="#12203A"/>
+    <path d="M16 22 V48 C16 52.4 26.1 56 40 56 C53.9 56 64 52.4 64 48 V22" fill="#1A3050"/>
+  </g>
+
+  <!-- Tool: File -->
+  <g transform="translate(120 248)">
+    <rect width="80" height="64" rx="12" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+    <path d="M28 16 H52 L60 24 V52 C60 56 56 60 52 60 H28 C24 60 20 56 20 52 V24 C20 20 24 16 28 16 Z" fill="#E2E8F0" stroke="#1E7AE5" stroke-width="1.5"/>
+    <path d="M52 16 V24 H60" stroke="#1E7AE5" stroke-width="1.5"/>
+  </g>
+
+  <!-- Tool: Search -->
+  <g transform="translate(700 248)">
+    <rect width="80" height="64" rx="12" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+    <circle cx="36" cy="32" r="12" fill="none" stroke="#1E7AE5" stroke-width="2.5"/>
+    <path d="M46 42 L56 52" stroke="#1E7AE5" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Tool: Workflow -->
+  <g transform="translate(410 440)">
+    <rect width="80" height="64" rx="12" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+    <rect x="16" y="20" width="16" height="16" rx="4" fill="#1E7AE5"/>
+    <rect x="48" y="20" width="16" height="16" rx="4" fill="#12203A"/>
+    <rect x="32" y="40" width="16" height="16" rx="4" fill="#38BDF8"/>
+    <path d="M32 28 H48 M40 36 V40" stroke="#64748B" stroke-width="1.5"/>
+  </g>
+</svg>

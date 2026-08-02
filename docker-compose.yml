@@ -1,0 +1,42 @@
+# ITN DevTech — Docker Compose
+# Pattern aligned with ChatPilot CRM (env-driven host ports, external Postgres).
+# Does NOT create a PostgreSQL container.
+#
+# Required: copy `.env.example` → `.env` at this repo root and set ports/URLs.
+# Host port mappings use ONLY environment variables (no hardcoded host ports).
+
+name: itndev
+
+services:
+  backend:
+    build:
+      context: ./ITNDev_API
+      dockerfile: Dockerfile
+    container_name: itndev-backend
+    ports:
+      - "${BACKEND_PORT}:${BACKEND_CONTAINER_PORT}"
+    env_file:
+      - ./ITNDev_API/.env
+    environment:
+      APP_HOST: "0.0.0.0"
+      APP_PORT: "${BACKEND_CONTAINER_PORT}"
+      APP_ENV: "${APP_ENV}"
+      APP_DEBUG: "${APP_DEBUG}"
+      CORS_ORIGINS: "${CORS_ORIGINS}"
+    restart: unless-stopped
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+  frontend:
+    build:
+      context: ./ITNDev_UI
+      dockerfile: Dockerfile
+      args:
+        # Browser-reachable API URL (never the Docker service DNS name)
+        VITE_API_URL: "${VITE_API_URL}"
+    container_name: itndev-frontend
+    ports:
+      - "${FRONTEND_PORT}:${FRONTEND_CONTAINER_PORT}"
+    depends_on:
+      - backend
+    restart: unless-stopped

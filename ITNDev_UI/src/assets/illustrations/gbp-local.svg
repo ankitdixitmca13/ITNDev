@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" fill="none" role="img" aria-labelledby="gbpTitle gbpDesc">
+  <title id="gbpTitle">Local business listing</title>
+  <desc id="gbpDesc">Map pin and business listing card for local SEO.</desc>
+  <rect width="900" height="560" rx="16" fill="#EEF4FB"/>
+
+  <!-- Map area -->
+  <rect x="80" y="80" width="360" height="400" rx="16" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+  <path d="M120 160 H400 M120 240 H360 M120 320 H380 M120 400 H320" stroke="#E2E8F0" stroke-width="2"/>
+  <path d="M200 100 V460 M320 100 V460" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- Map Pin -->
+  <g transform="translate(240 200)">
+    <path d="M60 0 C36 0 16 20 16 44 C16 72 60 120 60 120 C60 120 104 72 104 44 C104 20 84 0 60 0 Z" fill="#1E7AE5"/>
+    <circle cx="60" cy="40" r="16" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Listing Card -->
+  <g transform="translate(500 120)">
+    <rect width="320" height="320" rx="16" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+    <rect x="0" y="0" width="320" height="120" rx="16" fill="#1A3050"/>
+    <rect x="0" y="100" width="320" height="20" fill="#1A3050"/>
+    <rect x="24" y="144" width="180" height="12" rx="4" fill="#12203A"/>
+    <rect x="24" y="168" width="120" height="10" rx="4" fill="#CBD5E1"/>
+    <g transform="translate(24 196)">
+      <circle cx="8" cy="8" r="8" fill="#FBBF24"/>
+      <circle cx="28" cy="8" r="8" fill="#FBBF24"/>
+      <circle cx="48" cy="8" r="8" fill="#FBBF24"/>
+      <circle cx="68" cy="8" r="8" fill="#FBBF24"/>
+      <circle cx="88" cy="8" r="8" fill="#E2E8F0"/>
+    </g>
+    <rect x="24" y="232" width="272" height="10" rx="4" fill="#E2E8F0"/>
+    <rect x="24" y="252" width="220" height="10" rx="4" fill="#E2E8F0"/>
+    <rect x="24" y="280" width="120" height="32" rx="8" fill="#1E7AE5"/>
+  </g>
+
+  <path d="M440 280 H500" stroke="#1E7AE5" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 4"/>
+</svg>

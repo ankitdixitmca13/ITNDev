@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 560" fill="none" role="img" aria-labelledby="aiNetTitle aiNetDesc">
+  <title id="aiNetTitle">AI Agents and LLM Workflow Network</title>
+  <desc id="aiNetDesc">Enterprise AI architecture showing a central LLM core orchestrating Support, Sales, and Ops agent nodes with workflow routing and a chat interface panel.</desc>
+  <defs>
+    <linearGradient id="aiNetBg" x1="0" y1="0" x2="920" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#030712"/>
+      <stop offset="1" stop-color="#0A1628"/>
+    </linearGradient>
+    <linearGradient id="aiNetCore" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#1E7AE5"/>
+      <stop offset="1" stop-color="#1565C0"/>
+    </linearGradient>
+    <linearGradient id="aiNetPanel" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#151E32"/>
+      <stop offset="1" stop-color="#0A1628"/>
+    </linearGradient>
+    <filter id="aiNetGlow">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <marker id="aiArrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#1E7AE5" fill-opacity="0.7"/>
+    </marker>
+  </defs>
+  <rect width="920" height="560" rx="24" fill="url(#aiNetBg)"/>
+  <circle cx="460" cy="280" r="180" stroke="#1E7AE5" stroke-opacity="0.08" stroke-width="1"/>
+  <circle cx="460" cy="280" r="130" stroke="#1E7AE5" stroke-opacity="0.12" stroke-width="1"/>
+  <circle cx="460" cy="280" r="80" stroke="#1E7AE5" stroke-opacity="0.2" stroke-width="1"/>
+  <!-- Workflow arrows -->
+  <path d="M460 200 L460 130" stroke="#1E7AE5" stroke-opacity="0.5" stroke-width="2" marker-end="url(#aiArrow)"/>
+  <path d="M520 240 L620 180" stroke="#0D9488" stroke-opacity="0.5" stroke-width="2" marker-end="url(#aiArrow)"/>
+  <path d="M400 240 L300 180" stroke="#1E7AE5" stroke-opacity="0.5" stroke-width="2" marker-end="url(#aiArrow)"/>
+  <path d="M520 320 L640 380" stroke="#64748B" stroke-opacity="0.5" stroke-width="2" marker-end="url(#aiArrow)"/>
+  <path d="M400 320 L280 380" stroke="#0D9488" stroke-opacity="0.5" stroke-width="2" marker-end="url(#aiArrow)"/>
+  <path d="M460 360 L460 430" stroke="#1E7AE5" stroke-opacity="0.5" stroke-width="2" marker-end="url(#aiArrow)"/>
+  <!-- Central LLM Core -->
+  <g filter="url(#aiNetGlow)">
+    <circle cx="460" cy="280" r="52" fill="url(#aiNetCore)"/>
+    <circle cx="460" cy="280" r="38" stroke="#E8F1FB" stroke-opacity="0.15" stroke-width="1"/>
+    <circle cx="460" cy="280" r="20" fill="#E8F1FB" fill-opacity="0.9"/>
+    <text x="460" y="285" text-anchor="middle" fill="#1565C0" font-family="system-ui,sans-serif" font-size="11" font-weight="700">LLM</text>
+    <!-- Neural ring -->
+    <circle cx="460" cy="280" r="62" stroke="#14B8A6" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="4 6"/>
+  </g>
+  <!-- Support Agent -->
+  <g>
+    <rect x="260" y="130" width="120" height="56" rx="14" fill="#12203A" stroke="#0D9488" stroke-opacity="0.55" stroke-width="1.5"/>
+    <circle cx="284" cy="158" r="10" fill="#0D9488" fill-opacity="0.3"/>
+    <path d="M280 158 L288 158 M284 154 L284 162" stroke="#14B8A6" stroke-width="1.5" stroke-linecap="round"/>
+    <rect x="302" y="148" width="60" height="6" rx="3" fill="#E8F1FB" fill-opacity="0.5"/>
+    <rect x="302" y="162" width="40" height="4" rx="2" fill="#64748B"/>
+    <text x="284" y="178" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="9" font-weight="600">SUPPORT</text>
+  </g>
+  <!-- Sales Agent -->
+  <g>
+    <rect x="540" y="130" width="120" height="56" rx="14" fill="#12203A" stroke="#1E7AE5" stroke-opacity="0.55" stroke-width="1.5"/>
+    <circle cx="564" cy="158" r="10" fill="#1565C0" fill-opacity="0.3"/>
+    <path d="M560 162 L568 154 L568 162 L560 154" stroke="#1E7AE5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="582" y="148" width="60" height="6" rx="3" fill="#E8F1FB" fill-opacity="0.5"/>
+    <rect x="582" y="162" width="40" height="4" rx="2" fill="#64748B"/>
+    <text x="564" y="178" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="9" font-weight="600">SALES</text>
+  </g>
+  <!-- Ops Agent -->
+  <g>
+    <rect x="400" y="60" width="120" height="56" rx="14" fill="#12203A" stroke="#64748B" stroke-opacity="0.55" stroke-width="1.5"/>
+    <circle cx="424" cy="88" r="10" fill="#64748B" fill-opacity="0.3"/>
+    <rect x="420" y="84" width="8" height="8" rx="1" stroke="#94A3B8" stroke-width="1.5" fill="none"/>
+    <rect x="442" y="78" width="60" height="6" rx="3" fill="#E8F1FB" fill-opacity="0.5"/>
+    <rect x="442" y="92" width="40" height="4" rx="2" fill="#64748B"/>
+    <text x="424" y="108" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="9" font-weight="600">OPS</text>
+  </g>
+  <!-- Bottom workflow nodes -->
+  <rect x="220" y="380" width="100" height="44" rx="12" fill="#12203A" stroke="#334155" stroke-width="1"/>
+  <rect x="236" y="396" width="68" height="5" rx="2.5" fill="#64748B"/>
+  <rect x="236" y="408" width="48" height="4" rx="2" fill="#334155"/>
+  <rect x="600" y="380" width="100" height="44" rx="12" fill="#12203A" stroke="#334155" stroke-width="1"/>
+  <rect x="616" y="396" width="68" height="5" rx="2.5" fill="#64748B"/>
+  <rect x="616" y="408" width="48" height="4" rx="2" fill="#334155"/>
+  <rect x="410" y="430" width="100" height="44" rx="12" fill="#12203A" stroke="#0D9488" stroke-opacity="0.4" stroke-width="1"/>
+  <rect x="426" y="446" width="68" height="5" rx="2.5" fill="#14B8A6" fill-opacity="0.6"/>
+  <rect x="426" y="458" width="48" height="4" rx="2" fill="#334155"/>
+  <!-- Chat Interface Panel -->
+  <g>
+    <rect x="680" y="80" width="200" height="400" rx="18" fill="url(#aiNetPanel)" stroke="#1E7AE5" stroke-opacity="0.35" stroke-width="1.5"/>
+    <rect x="680" y="80" width="200" height="44" rx="18" fill="#151E32"/>
+    <rect x="700" y="96" width="80" height="8" rx="4" fill="#E8F1FB" fill-opacity="0.5"/>
+    <circle cx="852" cy="100" r="6" fill="#14B8A6" fill-opacity="0.5"/>
+    <!-- Chat bubbles -->
+    <rect x="700" y="140" width="140" height="36" rx="12" fill="#12203A" stroke="#334155"/>
+    <rect x="712" y="152" width="90" height="5" rx="2.5" fill="#64748B"/>
+    <rect x="712" y="162" width="60" height="4" rx="2" fill="#334155"/>
+    <rect x="720" y="190" width="130" height="36" rx="12" fill="#1565C0" fill-opacity="0.25" stroke="#1E7AE5" stroke-opacity="0.4"/>
+    <rect x="732" y="202" width="80" height="5" rx="2.5" fill="#E8F1FB" fill-opacity="0.6"/>
+    <rect x="732" y="212" width="55" height="4" rx="2" fill="#E8F1FB" fill-opacity="0.3"/>
+    <rect x="700" y="240" width="120" height="36" rx="12" fill="#12203A" stroke="#334155"/>
+    <rect x="712" y="252" width="70" height="5" rx="2.5" fill="#64748B"/>
+    <rect x="712" y="262" width="50" height="4" rx="2" fill="#334155"/>
+    <rect x="730" y="290" width="120" height="36" rx="12" fill="#0D9488" fill-opacity="0.15" stroke="#0D9488" stroke-opacity="0.35"/>
+    <rect x="742" y="302" width="75" height="5" rx="2.5" fill="#14B8A6" fill-opacity="0.7"/>
+    <rect x="742" y="312" width="50" height="4" rx="2" fill="#64748B"/>
+    <!-- Input bar -->
+    <rect x="696" y="440" width="168" height="28" rx="14" fill="#0A1628" stroke="#334155" stroke-width="1"/>
+    <rect x="708" y="450" width="80" height="5" rx="2.5" fill="#334155"/>
+    <circle cx="848" cy="454" r="8" fill="#1565C0"/>
+    <path d="M845 454 L851 454 M848 451 L848 457" stroke="#E8F1FB" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <!-- Left status panel -->
+  <rect x="40" y="80" width="160" height="120" rx="14" fill="#12203A" stroke="#334155" stroke-width="1"/>
+  <rect x="56" y="96" width="80" height="7" rx="3.5" fill="#E8F1FB" fill-opacity="0.4"/>
+  <rect x="56" y="116" width="128" height="6" rx="3" fill="#334155"/>
+  <rect x="56" y="130" width="100" height="6" rx="3" fill="#334155"/>
+  <rect x="56" y="144" width="110" height="6" rx="3" fill="#334155"/>
+  <rect x="56" y="168" width="60" height="20" rx="8" fill="#1565C0" fill-opacity="0.4"/>
+  <rect x="56" y="200" width="160" height="80" rx="14" fill="#12203A" stroke="#1E7AE5" stroke-opacity="0.3" stroke-width="1"/>
+  <path d="M72 260 L90 230 L108 245 L130 210 L150 225" stroke="#14B8A6" stroke-width="2" fill="none"/>
+  <circle cx="150" cy="225" r="3" fill="#14B8A6"/>
+</svg>
