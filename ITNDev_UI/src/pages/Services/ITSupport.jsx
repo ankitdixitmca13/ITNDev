@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { ArrowUpRight } from 'lucide-react'
+import { ArrowUpRight, Headset } from 'lucide-react'
 import SEO from '@/components/shared/SEO'
 import ServiceBrowser from '@/components/shared/ServiceBrowser'
 import EnterpriseHero from '@/components/shared/EnterpriseHero'
@@ -10,10 +10,11 @@ import SecurityFirst from '@/components/shared/SecurityFirst'
 import WorkplaceBand from '@/components/shared/WorkplaceBand'
 import WorkplaceGallery from '@/components/shared/WorkplaceGallery'
 import {
-  networkingInfrastructure,
-  networkingCabling,
-  networkingOps,
-  networkingTechnician,
+  itSupportHero,
+  cloudMultiMonitor,
+  aboutTeam,
+  officeMeeting,
+  aboutConsultation,
 } from '@/assets/images'
 import ServiceBreadcrumb from '@/components/shared/ServiceBreadcrumb'
 import Container from '@/components/ui/Container'
@@ -24,17 +25,16 @@ import Reveal from '@/components/home/Reveal'
 import { cn } from '@/lib/cn'
 import { ROUTES } from '@/lib/constants'
 import { faqSchema, breadcrumbSchema, serviceSchema, localBusinessSchema } from '@/lib/seo'
-import { NetworkArchitecture } from '@/assets/illustrations'
 import {
-  networkingProblems,
+  itSupportProblems,
   serviceGroups,
   managedItBenefits,
-  networkingProcess,
-  networkingIndustries,
+  itSupportProcess,
+  itSupportIndustries,
   techStack,
-  networkingWhy,
-  networkingFaqs,
-} from '@/data/networkingService'
+  itSupportWhy,
+  itSupportFaqs,
+} from '@/data/itSupportService'
 import { getRelatedPillars } from '@/data/pillars'
 
 const relatedServices = getRelatedPillars('networking').map((pillar) => ({
@@ -43,9 +43,9 @@ const relatedServices = getRelatedPillars('networking').map((pillar) => ({
   why: pillar.description,
 }))
 
-const consultNetworking = `${ROUTES.consultation}?intent=networking`
+const consultItSupport = `${ROUTES.consultation}?intent=it-support`
 
-export default function Networking() {
+export default function ITSupport() {
   const [activeId, setActiveId] = useState(serviceGroups[0].id)
   const active = serviceGroups.find((item) => item.id === activeId) || serviceGroups[0]
 
@@ -55,63 +55,65 @@ export default function Networking() {
     breadcrumbSchema([
       { name: 'Home', path: '/' },
       { name: 'Services', path: '/services' },
-      { name: 'IT Networking & Infrastructure', path: '/services/networking' },
+      { name: 'IT Support Services', path: '/services/it-support' },
     ]),
     serviceSchema({
-      name: 'IT Networking & Infrastructure',
+      name: 'IT Support Services',
       description:
-        'ITN DevTech is an enterprise IT infrastructure partner helping businesses design, deploy, secure, and maintain complete IT environments — networking, servers, managed IT, security, productivity platforms, and consulting.',
-      path: '/services/networking',
+        'ITN DevTech provides fast, reliable and secure remote IT support — technical support, system maintenance, email troubleshooting, software and OS installation, virus protection, cloud backup, and everyday device support for businesses and individuals.',
+      path: '/services/it-support',
     }),
-    faqSchema(networkingFaqs),
+    faqSchema(itSupportFaqs),
   ]
 
   return (
     <>
       <SEO
-        title="IT Networking & Infrastructure — Enterprise Network, Servers & Managed IT"
-        description="Enterprise IT infrastructure partner for SMEs and mid-market organizations: network design, servers, managed IT, security, Microsoft 365, AMC, and business IT consulting from ITN DevTech."
-        path="/services/networking"
-        keywords="Enterprise IT Infrastructure, Office Network Design, Managed IT Services, Windows Server, Firewall, AMC, Business IT Consulting"
+        title="IT Support Services | Remote IT Support"
+        description="Get reliable remote IT support from ITN DevTech. Computer, Windows, software, email, Microsoft 365, network, security and technical support for businesses and individuals."
+        path="/services/it-support"
+        keywords="IT Support, IT Support Services, Technical Support, Computer Support, IT Helpdesk, Remote IT Support, Microsoft 365 Support, Windows Support, Email Support"
         jsonLd={jsonLd}
       />
 
       {/* 1. Hero */}
       <EnterpriseHero
-        headingId="networking-hero-heading"
+        headingId="it-support-hero-heading"
         breadcrumb={
           <ServiceBreadcrumb
-            current="IT Networking & Infrastructure"
+            current="IT Support Services"
             mutedClassName="text-slate-500"
             currentClassName="text-slate-300"
           />
         }
-        eyebrow="Enterprise IT Infrastructure Partner"
+        eyebrow="Remote IT Support Services"
         eyebrowClassName="text-sky-300"
-        title="Complete IT Environments — Designed, Secured & Maintained"
-        description="ITN DevTech helps SMEs and mid-market organizations build reliable infrastructure — from enterprise networking and servers to managed IT, security, and productivity platforms — under one accountable partner."
-        highlight="Networks. Servers. Security. Continuity."
-        image={networkingInfrastructure}
-        imageAlt="Enterprise networking and infrastructure environment with active equipment"
-        primaryTo={consultNetworking}
-        secondaryTo={ROUTES.solutions}
+        title="Fast, Reliable & Secure IT Support"
+        description="Get expert IT support for your technical problems through secure online assistance."
+        highlight="Online technical assistance — no onsite technician visit required."
+        image={itSupportHero}
+        imageAlt="Female IT support technician at a workstation with dual monitors showing a helpdesk dashboard and system diagnostics"
+        primaryTo={consultItSupport}
+        primaryLabel="Get Free Consultation"
+        secondaryTo={ROUTES.contact}
+        secondaryLabel="Connect With Us"
       />
 
       {/* 2. Business Challenges */}
-      <section className="bg-slate-100 py-section" aria-labelledby="net-challenges-heading">
+      <section className="bg-slate-100 py-section" aria-labelledby="it-challenges-heading">
         <Container>
           <Reveal className="max-w-3xl">
-            <p className="text-overline uppercase text-sky-700">Business challenges</p>
-            <h2 id="net-challenges-heading" className="mt-4 text-heading-2 text-slate-900 text-balance">
-              Infrastructure gaps that quietly erode productivity and risk posture.
+            <p className="text-overline uppercase text-sky-700">Common problems we solve</p>
+            <h2 id="it-challenges-heading" className="mt-4 text-heading-2 text-slate-900 text-balance">
+              Common IT problems we solve — remotely.
             </h2>
             <p className="mt-4 text-lead text-slate-600">
-              Most organizations feel these problems as “IT issues.” They are usually architecture,
-              ownership, and continuity gaps.
+              Slow computers, Windows and software errors, email trouble, viruses, and network or
+              printer issues — our online IT support gets you back to work fast.
             </p>
           </Reveal>
           <ol className="mt-12 divide-y divide-slate-200 overflow-hidden rounded-2xl border border-slate-200 bg-white">
-            {networkingProblems.map((item, index) => (
+            {itSupportProblems.map((item, index) => (
               <Reveal
                 key={item.title}
                 delay={0.03 * index}
@@ -132,27 +134,33 @@ export default function Networking() {
       </section>
 
       {/* 3. Service Browser */}
-      <ServiceBrowser activeId="networking" />
-
-      <WorkplaceBand
-        image={networkingOps}
-        alt="IT engineer working among enterprise server racks in a production infrastructure environment"
-        eyebrow="Field execution"
-        title="Engineers who design, install, and harden real office infrastructure."
-        body="From core switching and firewalls to Wi-Fi coverage and rack builds — our networking work happens on-site and in production environments, not only on diagrams."
+      <ServiceBrowser
+        activeId="networking"
+        activeLabel="IT Support"
+        activeDescription="Remote technical support, troubleshooting, software, email, security and business IT assistance."
+        activeIcon={Headset}
       />
 
-      {/* 4. Seven Service Groups */}
+      <WorkplaceBand
+        image={cloudMultiMonitor}
+        alt="IT support specialist resolving a technical issue through a secure remote session"
+        eyebrow="Remote-first delivery"
+        title="Real specialists resolving real IT problems — online, in real time."
+        body="From system errors and email issues to virus removal and software setup, our IT support is delivered through secure remote assistance — so most problems are fixed quickly without waiting for a site visit."
+      />
+
+      {/* 4. IT Support Service Catalog */}
       <section className="bg-white py-section" aria-labelledby="service-groups-heading">
         <Container>
           <Reveal className="max-w-3xl">
-            <p className="text-overline uppercase text-sky-700">Service catalog</p>
+            <p className="text-overline uppercase text-sky-700">IT support services</p>
             <h2 id="service-groups-heading" className="mt-4 text-heading-2 text-slate-900 text-balance">
-              Seven practices. One infrastructure partnership.
+              Everything you need from one IT support partner.
             </h2>
             <p className="mt-4 text-lead text-slate-600">
-              Explore how we cover networking, servers, managed IT, productivity, security, operating
-              systems, and consulting — designed as complementary capabilities, not disconnected add-ons.
+              Explore our IT support services — technical support, system maintenance, email
+              troubleshooting, software and OS installation, security and virus protection, cloud
+              backup, and everyday device support — all delivered remotely.
             </p>
           </Reveal>
 
@@ -160,7 +168,7 @@ export default function Networking() {
             <div
               className="flex gap-0 overflow-x-auto border-b border-slate-200 bg-slate-50"
               role="tablist"
-              aria-label="Infrastructure service groups"
+              aria-label="IT support service groups"
             >
               {serviceGroups.map((item) => {
                 const isActive = item.id === activeId
@@ -192,17 +200,6 @@ export default function Networking() {
                 </p>
                 <h3 className="mt-4 text-heading-2 text-slate-900">{active.name}</h3>
                 <p className="mt-4 text-lead text-slate-600">{active.summary}</p>
-                {active.id === 'network' ? (
-                  <img
-                    src={NetworkArchitecture}
-                    alt="Enterprise LAN, WAN, Wi-Fi, and VPN architecture overview"
-                    width={860}
-                    height={420}
-                    className="mt-6 hidden h-auto w-full rounded-2xl border border-slate-200 md:block"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                ) : null}
               </div>
               <ul className="list-readable md:col-span-7">
                 {active.services.map((service) => (
@@ -220,18 +217,39 @@ export default function Networking() {
         </Container>
       </section>
 
+      {/* 4b. Guided help */}
+      <section className="bg-slate-900 py-section text-white" aria-labelledby="not-sure-heading">
+        <Container>
+          <Reveal className="mx-auto max-w-3xl text-center">
+            <p className="text-overline uppercase text-sky-300">Guided help</p>
+            <h2 id="not-sure-heading" className="mt-4 text-heading-2 text-white text-balance">
+              Not Sure What Service You Need?
+            </h2>
+            <p className="mt-4 text-lead text-slate-300">
+              Let our experts guide you to the right IT support solution.
+            </p>
+            <div className="mt-8 flex justify-center">
+              <Button as={Link} to={consultItSupport} variant="primary" size="lg">
+                Connect With Us Now
+                <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+              </Button>
+            </div>
+          </Reveal>
+        </Container>
+      </section>
+
       {/* 5. Managed IT Benefits */}
       <section className="bg-sky-50 py-section" aria-labelledby="managed-benefits-heading">
         <Container>
           <div className="grid gap-12 lg:grid-cols-12">
             <Reveal className="lg:col-span-4">
-              <p className="text-overline uppercase text-sky-700">Managed IT benefits</p>
+              <p className="text-overline uppercase text-sky-700">Why remote IT support</p>
               <h2 id="managed-benefits-heading" className="mt-4 text-heading-2 text-slate-900 text-balance">
-                Infrastructure that stays an operating advantage.
+                Support that keeps your business running.
               </h2>
               <p className="mt-4 text-body text-slate-600">
-                Deployment is only the starting point. Managed coverage keeps networks, servers, and
-                endpoints healthy as headcount and locations grow.
+                Remote IT support means faster fixes, less downtime, and one dependable team for
+                system, email, software, and security issues.
               </p>
               <Link to={ROUTES.managedItSupport} className="mt-6 inline-flex">
                 <LinkArrow>Explore Managed IT Support</LinkArrow>
@@ -254,17 +272,17 @@ export default function Networking() {
         </Container>
       </section>
 
-      {/* 6. Business IT Process */}
-      <section className="bg-white py-section" aria-labelledby="process-net-heading">
+      {/* 6. How Remote Support Works */}
+      <section className="bg-white py-section" aria-labelledby="it-process-heading">
         <Container>
           <Reveal className="max-w-2xl">
-            <p className="text-overline uppercase text-sky-700">Business IT process</p>
-            <h2 id="process-net-heading" className="mt-4 text-heading-2 text-slate-900 text-balance">
-              From discovery to managed operations — with documentation you can own.
+            <p className="text-overline uppercase text-sky-700">How remote IT support works</p>
+            <h2 id="it-process-heading" className="mt-4 text-heading-2 text-slate-900 text-balance">
+              From your first message to a confirmed fix — simple and secure.
             </h2>
           </Reveal>
-          <ol className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {networkingProcess.map((item, index) => (
+          <ol className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+            {itSupportProcess.map((item, index) => (
               <Reveal
                 key={item.step}
                 delay={0.03 * index}
@@ -281,20 +299,20 @@ export default function Networking() {
       </section>
 
       {/* 7. Industries */}
-      <section className="bg-slate-900 py-section text-white" aria-labelledby="industries-net-heading">
+      <section className="bg-slate-900 py-section text-white" aria-labelledby="it-industries-heading">
         <Container>
           <Reveal className="max-w-3xl">
-            <p className="text-overline uppercase text-sky-300">Industries</p>
-            <h2 id="industries-net-heading" className="mt-4 text-heading-2 text-white text-balance">
-              Built for workplaces where downtime is not theoretical.
+            <p className="text-overline uppercase text-sky-300">Who we help</p>
+            <h2 id="it-industries-heading" className="mt-4 text-heading-2 text-white text-balance">
+              Remote IT support for teams and individuals alike.
             </h2>
             <p className="mt-4 text-lead text-slate-300">
-              Environments with roughly 10–500 employees — where infrastructure must support real
-              shifts, guests, patients, students, and store operations.
+              From small and growing businesses to remote teams and home offices — dependable IT
+              support wherever you work.
             </p>
           </Reveal>
           <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {networkingIndustries.map((industry, index) => (
+            {itSupportIndustries.map((industry, index) => (
               <Reveal
                 key={industry.name}
                 delay={0.03 * index}
@@ -309,17 +327,17 @@ export default function Networking() {
         </Container>
       </section>
 
-      {/* 8. Technology Stack */}
+      {/* 8. Platforms We Support */}
       <section className="border-y border-slate-200 bg-slate-50 py-section" aria-labelledby="tech-stack-heading">
         <Container>
           <Reveal className="mx-auto max-w-2xl text-center">
-            <p className="text-overline uppercase text-sky-700">Technology stack</p>
+            <p className="text-overline uppercase text-sky-700">Platforms we support</p>
             <h2 id="tech-stack-heading" className="mt-4 text-heading-2 text-slate-900 text-balance">
-              Platforms we design and operate around.
+              The systems and tools we support every day.
             </h2>
             <p className="mt-4 text-body text-slate-600">
-              Selected for operational fit across networking, security, identity, virtualization, and
-              storage — not for brand theater.
+              From operating systems and email platforms to antivirus, cloud backup, and secure
+              remote-access tools — we support what your team actually uses.
             </p>
           </Reveal>
           <ul className="mt-8 flex flex-wrap justify-center gap-4">
@@ -336,16 +354,16 @@ export default function Networking() {
       </section>
 
       {/* 9. Why ITN DevTech */}
-      <section className="bg-white py-section" aria-labelledby="why-net-heading">
+      <section className="bg-white py-section" aria-labelledby="it-why-heading">
         <Container className="grid gap-12 lg:grid-cols-12">
           <Reveal className="lg:col-span-4">
-            <p className="text-overline uppercase text-sky-700">Why ITN DevTech</p>
-            <h2 id="why-net-heading" className="mt-4 text-heading-2 text-slate-900 text-balance">
-              An infrastructure partner built for long-term operations.
+            <p className="text-overline uppercase text-sky-700">Why choose us</p>
+            <h2 id="it-why-heading" className="mt-4 text-heading-2 text-slate-900 text-balance">
+              Why choose ITN DevTech for IT support?
             </h2>
           </Reveal>
           <ul className="divide-y divide-slate-200 border-y border-slate-200 lg:col-span-8">
-            {networkingWhy.map((item, index) => (
+            {itSupportWhy.map((item, index) => (
               <Reveal key={item.title} delay={0.03 * index} as="li" className="py-6">
                 <h3 className="text-heading-3 text-slate-900">{item.title}</h3>
                 <p className="mt-4 text-body text-slate-600">{item.detail}</p>
@@ -360,27 +378,27 @@ export default function Networking() {
       <TrustReasons tone="muted" />
 
       {/* 10. FAQs */}
-      <section className="bg-slate-50 py-section" aria-labelledby="net-faq-heading">
+      <section className="bg-slate-50 py-section" aria-labelledby="it-faq-heading">
         <Container className="grid gap-12 lg:grid-cols-12">
           <Reveal className="lg:col-span-4">
             <p className="text-overline uppercase text-sky-700">FAQs</p>
-            <h2 id="net-faq-heading" className="mt-4 text-heading-2 text-slate-900 text-balance">
-              Practical answers on scope, AMC, and how engagements start.
+            <h2 id="it-faq-heading" className="mt-4 text-heading-2 text-slate-900 text-balance">
+              Practical answers on IT support scope and how it works.
             </h2>
           </Reveal>
           <Reveal className="lg:col-span-8" delay={0.06}>
-            <Accordion items={networkingFaqs} />
+            <Accordion items={itSupportFaqs} />
           </Reveal>
         </Container>
       </section>
 
       {/* 11. Related Services */}
-      <section className="bg-white py-section" aria-labelledby="related-net-heading">
+      <section className="bg-white py-section" aria-labelledby="it-related-heading">
         <Container>
           <Reveal>
             <p className="text-overline uppercase text-sky-700">Related services</p>
-            <h2 id="related-net-heading" className="mt-4 text-heading-2 text-slate-900">
-              Infrastructure pairs with development, cloud, AI, and growth.
+            <h2 id="it-related-heading" className="mt-4 text-heading-2 text-slate-900">
+              IT support pairs with development, cloud, AI, and growth.
             </h2>
           </Reveal>
           <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -401,20 +419,20 @@ export default function Networking() {
       </section>
 
       <WorkplaceGallery
-        eyebrow="On-site delivery"
-        title="Server rooms, structured cabling, and live infrastructure — not stock poses."
+        eyebrow="Behind the support"
+        title="Real specialists helping real users — through secure online sessions."
         images={[
           {
-            src: networkingInfrastructure,
-            alt: "Enterprise server room with network racks and structured cabling",
+            src: officeMeeting,
+            alt: "IT support professional troubleshooting a computer issue on a laptop",
           },
           {
-            src: networkingCabling,
-            alt: "Technician working with networking cabling and enterprise equipment",
+            src: aboutConsultation,
+            alt: "IT helpdesk consultant assisting a business user with a software problem",
           },
           {
-            src: networkingTechnician,
-            alt: "Engineer inspecting enterprise infrastructure equipment in a professional facility",
+            src: aboutTeam,
+            alt: "Remote IT support team providing online technical assistance",
           },
         ]}
       />
@@ -425,16 +443,16 @@ export default function Networking() {
           <Reveal className="max-w-3xl">
             <p className="text-overline uppercase text-sky-300">Next step</p>
             <h2 className="mt-4 text-heading-2 text-white text-balance">
-              Ready to strengthen your business infrastructure?
+              Ready for fast, reliable IT support?
             </h2>
             <p className="mt-4 text-body text-slate-300">
-              Start with a free IT consultation, request an infrastructure assessment, or ask for an
-              AMC proposal tailored to your sites and systems.
+              Start with a free consultation. Tell us the issue — system errors, email, software,
+              security, or devices — and we'll resolve it through secure remote support.
             </p>
           </Reveal>
           <Reveal delay={0.06} className="mt-8 flex flex-col gap-4 sm:flex-row sm:flex-wrap">
-            <Button as={Link} to={consultNetworking} variant="primary" size="lg">
-              Book Free Consultation
+            <Button as={Link} to={consultItSupport} variant="primary" size="lg">
+              Get Free Consultation
               <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
             </Button>
             <Button

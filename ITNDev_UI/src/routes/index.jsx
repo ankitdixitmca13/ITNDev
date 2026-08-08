@@ -13,7 +13,7 @@ const WebSolutions = lazy(() => import('@/pages/Services/WebSolutions'))
 const DigitalMarketing = lazy(() => import('@/pages/Services/DigitalMarketing'))
 const Software = lazy(() => import('@/pages/Services/Software'))
 const AI = lazy(() => import('@/pages/Services/AI'))
-const Networking = lazy(() => import('@/pages/Services/Networking'))
+const ITSupport = lazy(() => import('@/pages/Services/ITSupport'))
 const ManagedITSupport = lazy(() => import('@/pages/Services/ManagedITSupport'))
 const Cloud = lazy(() => import('@/pages/Services/Cloud'))
 const Portfolio = lazy(() => import('@/pages/Portfolio'))
@@ -65,7 +65,7 @@ function AnimatedRoutes() {
               <Route path="services/digital-marketing" element={<DigitalMarketing />} />
               <Route path="services/software" element={<Software />} />
               <Route path="services/ai" element={<AI />} />
-              <Route path="services/networking" element={<Networking />} />
+              <Route path="services/it-support" element={<ITSupport />} />
               <Route path="services/managed-it-support" element={<ManagedITSupport />} />
               <Route
                 path="services/machine-repair"

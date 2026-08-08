@@ -24,7 +24,7 @@ const sections = [
     title: 'Core Solutions',
     links: [
       { label: 'All Services', path: ROUTES.services },
-      { label: 'IT Networking & Infrastructure', path: ROUTES.networking },
+      { label: 'IT Support', path: ROUTES.networking },
       { label: 'Website Development', path: ROUTES.web },
       { label: 'Software Development', path: ROUTES.software },
       { label: 'Cloud Infrastructure', path: ROUTES.cloud },

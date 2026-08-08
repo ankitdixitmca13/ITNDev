@@ -26,7 +26,7 @@ export default function Footer() {
               </span>
             </Link>
             <p className="mt-6 max-w-sm text-footer text-slate-400">
-              Trusted long-term technology partner for networking, development, AI, and digital
+              Trusted long-term technology partner for IT support, development, AI, and digital
               growth.
             </p>
             <div className="mt-6 space-y-2 text-footer">

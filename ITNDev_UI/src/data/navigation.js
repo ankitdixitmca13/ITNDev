@@ -4,11 +4,11 @@ import { ROUTES } from '@/lib/constants'
 export const servicesMegaNav = [
   {
     id: 'networking',
-    label: 'IT Networking & Infrastructure',
+    label: 'IT Support',
     path: ROUTES.networking,
     description:
-      'Enterprise networking, servers, managed IT, security, AMC and business IT consulting.',
-    icon: 'network',
+      'Remote technical support, troubleshooting, software, email, security and business IT assistance.',
+    icon: 'support',
   },
   {
     id: 'development',
@@ -64,7 +64,7 @@ export const footerNav = {
     { label: 'Consultation', path: ROUTES.consultation },
   ],
   services: [
-    { label: 'IT Networking & Infrastructure', path: ROUTES.networking },
+    { label: 'IT Support', path: ROUTES.networking },
     { label: 'Development & Maintenance', path: ROUTES.web },
     { label: 'Cloud Infrastructure', path: ROUTES.cloud },
     { label: 'AI Integration & Automation', path: ROUTES.ai },

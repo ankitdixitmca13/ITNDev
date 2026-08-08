@@ -6,6 +6,7 @@ import networkingInfrastructure from './workplace/networking-infrastructure.jpg'
 import networkingTechnician from './workplace/networking-technician.jpg'
 import networkingCabling from './workplace/networking-cabling.jpg'
 import networkingOps from './workplace/networking-ops.jpg'
+import itSupportHero from './workplace/it-support-hero.png'
 import managedItConsulting from './workplace/managed-it-consulting.jpg'
 import developmentCollaboration from './workplace/development-collaboration.jpg'
 import devWhiteboard from './workplace/dev-whiteboard.jpg'
@@ -29,6 +30,7 @@ export const workplaceImages = {
   networkingTechnician,
   networkingCabling,
   networkingOps,
+  itSupportHero,
   managedItConsulting,
   developmentCollaboration,
   devWhiteboard,
@@ -53,6 +55,7 @@ export {
   networkingTechnician,
   networkingCabling,
   networkingOps,
+  itSupportHero,
   managedItConsulting,
   developmentCollaboration,
   devWhiteboard,
