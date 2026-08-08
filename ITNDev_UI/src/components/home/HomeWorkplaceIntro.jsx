@@ -4,7 +4,7 @@ import Container from '@/components/ui/Container'
 import Button from '@/components/ui/Button'
 import Reveal from '@/components/home/Reveal'
 import { ROUTES } from '@/lib/constants'
-import { developmentCollaboration } from '@/assets/images'
+import { cloudMultiMonitor } from '@/assets/images'
 
 /**
  * Home — workplace intro after Hero. Does not alter Hero or diagrams.
@@ -16,8 +16,8 @@ export default function HomeWorkplaceIntro() {
         <Reveal className="lg:col-span-7">
           <figure className="overflow-hidden rounded-2xl border border-black/5 shadow-elevated">
             <img
-              src={developmentCollaboration}
-              alt="Engineers and consultants collaborating in a modern technology workspace"
+              src={cloudMultiMonitor}
+              alt="IT professional working at a multi-monitor workstation in a modern technology office"
               width={1600}
               height={1000}
               className="aspect-[16/10] max-h-[35vh] w-full object-cover"

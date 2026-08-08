@@ -12,7 +12,7 @@ export const ROUTES = {
   digitalMarketing: '/services/digital-marketing',
   software: '/services/software',
   ai: '/services/ai',
-  networking: '/services/networking',
+  networking: '/services/it-support',
   managedItSupport: '/services/managed-it-support',
   cloud: '/services/cloud',
   portfolio: '/portfolio',

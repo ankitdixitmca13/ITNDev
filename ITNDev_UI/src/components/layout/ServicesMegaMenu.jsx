@@ -1,12 +1,13 @@
 import { useEffect, useId, useRef, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
-import { ArrowUpRight, ChevronDown, Cloud, Code2, Network, Sparkles, TrendingUp } from 'lucide-react'
+import { ArrowUpRight, ChevronDown, Cloud, Code2, Headset, Network, Sparkles, TrendingUp } from 'lucide-react'
 import { servicesMegaNav } from '@/data/navigation'
 import { ROUTES } from '@/lib/constants'
 import { cn } from '@/lib/cn'
 import Container from '@/components/ui/Container'
 
 const ICONS = {
+  support: Headset,
   network: Network,
   code: Code2,
   cloud: Cloud,
